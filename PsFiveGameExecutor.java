@@ -1,0 +1,81 @@
+class PsFiveGameExecutor {
+
+    public static void main(String[] game) {
+
+        PsFiveGame.createGame("Spider-Man 2","Action",4999,2023,"Insomniac","Sony",true,16,90.5,"Single");
+		PsFiveGame.getGameDetails();
+        PsFiveGame.createGame("God of War Ragnarok","Adventure",4599,2022,"Santa Monica","Sony",false,18,84.2,"Single");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("FIFA 24","Sports",3999,2023,"EA Sports","EA",true,3,45.5,"Multiplayer");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Call of Duty MW3","Shooter",5599,2023,"Infinity Ward","Activision",true,18,120.0,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("GTA V","Open World",2999,2015,"Rockstar","Rockstar",true,18,95.0,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Horizon Forbidden West","RPG",4999,2022,"Guerrilla","Sony",false,16,88.5,"Single");
+		PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("The Last of Us Part 1","Survival",4599,2022,"Naughty Dog","Sony",false,18,79.4,"Single");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Gran Turismo 7","Racing",4299,2022,"Polyphony","Sony",true,3,110.0,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Resident Evil 4","Horror",3999,2023,"Capcom","Capcom",false,18,67.8,"Single");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Assassin Creed Mirage","Action",4499,2023,"Ubisoft","Ubisoft",false,16,75.5,"Single");
+        PsFiveGame.getGameDetails();
+        PsFiveGame.createGame("Fortnite","Battle Royale",0,2020,"Epic Games","Epic",true,12,50.0,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Elden Ring","RPG",4999,2022,"FromSoftware","Bandai",true,16,60.0,"Single");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Cyberpunk 2077","RPG",3499,2020,"CD Projekt","CDPR",false,18,70.2,"Single");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("WWE 2K23","Sports",3999,2023,"2K","2K",true,16,85.5,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("NBA 2K24","Sports",4599,2023,"2K","2K",true,3,102.0,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Far Cry 6","Action",2999,2021,"Ubisoft","Ubisoft",true,18,68.3,"Single");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Minecraft","Sandbox",2499,2018,"Mojang","Microsoft",true,7,30.0,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Demon Souls","RPG",4999,2020,"Bluepoint","Sony",false,18,55.5,"Single");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Ghost of Tsushima","Action",4299,2021,"Sucker Punch","Sony",false,18,65.0,"Single");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Hitman 3","Stealth",3499,2021,"IO Interactive","IO",false,18,80.0,"Single");
+        PsFiveGame.getGameDetails();
+        PsFiveGame.createGame("Watch Dogs Legion","Action",2799,2020,"Ubisoft","Ubisoft",true,18,72.0,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Control","Sci-Fi",1999,2019,"Remedy","505 Games",false,16,42.3,"Single");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Battlefield 2042","Shooter",3999,2021,"DICE","EA",true,18,115.0,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Deathloop","Action",3599,2021,"Arkane","Bethesda",true,18,38.5,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Returnal","Sci-Fi",4599,2021,"Housemarque","Sony",false,16,60.5,"Single");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Street Fighter 6","Fighting",3999,2023,"Capcom","Capcom",true,12,50.7,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Tekken 8","Fighting",4999,2024,"Bandai","Bandai",true,16,85.5,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Alan Wake 2","Horror",4499,2023,"Remedy","Epic",false,18,82.0,"Single");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("No Mans Sky","Adventure",2499,2016,"Hello Games","Hello",true,7,95.0,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Final Fantasy XVI","RPG",4999,2023,"Square Enix","Square",false,16,91.0,"Single");
+         PsFiveGame.getGameDetails();
+        PsFiveGame.createGame("Dragon Ball Z Kakarot","Action",2999,2020,"CyberConnect2","Bandai",false,12,40.5,"Single");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Lies of P","RPG",3999,2023,"Neowiz","Neowiz",false,16,50.5,"Single");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Red Dead Redemption 2","Open World",3499,2018,"Rockstar","Rockstar",true,18,105.0,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Among Us","Party",1999,2020,"Innersloth","Innersloth",true,7,5.5,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("It Takes Two","Adventure",2499,2021,"Hazelight","EA",true,12,45.0,"Multi");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("Days Gone","Survival",2999,2019,"Bend Studio","Sony",false,18,70.0,"Single");
+        PsFiveGame.getGameDetails();
+		PsFiveGame.createGame("The Crew Motorfest","Racing",3999,2023,"Ubisoft","Ubisoft",true,3,95.5,"Multi");
+        PsFiveGame.getGameDetails();
+       
+    }
+}
