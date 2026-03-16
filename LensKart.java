@@ -1,50 +1,82 @@
 class LensKart {
 
-    int storeId;
-    String storeName;
-    String location;
-    String city;
-    String state;
+    int companyId;
+    String companyName;
+    String founder;
+    String headquarters;
     String country;
-    int totalEmployees;
-    int totalFramesAvailable;
-    int totalCustomersPerDay;
-    String openingTime;
-    String closingTime;
-    boolean hasEyeTestService;
-    boolean hasOnlineOrders;
-    boolean hasHomeDelivery;
-    boolean hasReturnPolicy;
-    String storeManager;
     int establishedYear;
-    String contactNumber;
-    double dailyRevenue;
-    String storeType;
-	Frame frame;
+    int totalStores;
+    boolean onlineStore;
+    boolean homeEyeTest;
+    boolean returnPolicy;
+    String mainProduct;
+    int employees;
+    String website;
+    int deliveryDays;
+    boolean internationalShipping;
+    String mobileApp;
+    int rating;
+    String brandAmbassador;
+    String customerSupport;
+    String companyStatus;
+
+    Frame frame;
+
+    public LensKart(int companyId,String companyName,String founder,
+    String headquarters,String country,int establishedYear,
+    int totalStores,boolean onlineStore,boolean homeEyeTest,
+    boolean returnPolicy,String mainProduct,int employees,
+    String website,int deliveryDays,boolean internationalShipping,
+    String mobileApp,int rating,String brandAmbassador,
+    String customerSupport,String companyStatus,Frame frame){
+
+        this.companyId=companyId;
+        this.companyName=companyName;
+        this.founder=founder;
+        this.headquarters=headquarters;
+        this.country=country;
+        this.establishedYear=establishedYear;
+        this.totalStores=totalStores;
+        this.onlineStore=onlineStore;
+        this.homeEyeTest=homeEyeTest;
+        this.returnPolicy=returnPolicy;
+        this.mainProduct=mainProduct;
+        this.employees=employees;
+        this.website=website;
+        this.deliveryDays=deliveryDays;
+        this.internationalShipping=internationalShipping;
+        this.mobileApp=mobileApp;
+        this.rating=rating;
+        this.brandAmbassador=brandAmbassador;
+        this.customerSupport=customerSupport;
+        this.companyStatus=companyStatus;
+        this.frame=frame;
+    }
 
     public void getLensKartDetails(){
 
-        System.out.println("-------");
-        System.out.println("The LensKart Store details : ");
-        System.out.println("The storeName : "+this.storeName);
-        System.out.println("The location : "+this.location);
-        System.out.println("The city : "+this.city);
-        System.out.println("The state : "+this.state);
-        System.out.println("The country : "+this.country);
-        System.out.println("The totalEmployees : "+this.totalEmployees);
-        System.out.println("The totalFramesAvailable : "+this.totalFramesAvailable);
-        System.out.println("The totalCustomersPerDay : "+this.totalCustomersPerDay);
-        System.out.println("The openingTime : "+this.openingTime);
-        System.out.println("The closingTime : "+this.closingTime);
-        System.out.println("The hasEyeTestService : "+this.hasEyeTestService);
-        System.out.println("The hasOnlineOrders : "+this.hasOnlineOrders);
-        System.out.println("The hasHomeDelivery : "+this.hasHomeDelivery);
-        System.out.println("The hasReturnPolicy : "+this.hasReturnPolicy);
-        System.out.println("The storeManager : "+this.storeManager);
-        System.out.println("The establishedYear : "+this.establishedYear);
-        System.out.println("The contactNumber : "+this.contactNumber);
-        System.out.println("The dailyRevenue : "+this.dailyRevenue);
-        System.out.println("The storeType : "+this.storeType);
-		frame.getFrameDetails();
+        System.out.println("companyId : "+this.companyId);
+        System.out.println("companyName : "+this.companyName);
+        System.out.println("founder : "+this.founder);
+        System.out.println("headquarters : "+this.headquarters);
+        System.out.println("country : "+this.country);
+        System.out.println("establishedYear : "+this.establishedYear);
+        System.out.println("totalStores : "+this.totalStores);
+        System.out.println("onlineStore : "+this.onlineStore);
+        System.out.println("homeEyeTest : "+this.homeEyeTest);
+        System.out.println("returnPolicy : "+this.returnPolicy);
+        System.out.println("mainProduct : "+this.mainProduct);
+        System.out.println("employees : "+this.employees);
+        System.out.println("website : "+this.website);
+        System.out.println("deliveryDays : "+this.deliveryDays);
+        System.out.println("internationalShipping : "+this.internationalShipping);
+        System.out.println("mobileApp : "+this.mobileApp);
+        System.out.println("rating : "+this.rating);
+        System.out.println("brandAmbassador : "+this.brandAmbassador);
+        System.out.println("customerSupport : "+this.customerSupport);
+        System.out.println("companyStatus : "+this.companyStatus);
+
+        frame.getFrameDetails();
     }
 }

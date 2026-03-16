@@ -4,47 +4,81 @@ class TourismAngadi {
     String agencyName;
     String ownerName;
     String location;
-    String contactNumber;
-    String email;
-    String website;
+    String country;
     int establishedYear;
     int totalEmployees;
-    String specialization;
-    boolean domesticTours;
-    boolean internationalTours;
-    boolean onlineBooking;
-    boolean hotelBooking;
-    boolean flightBooking;
-    String openingTime;
-    String closingTime;
+    int totalPackages;
     double annualRevenue;
-    String licenseNumber;
+    String managerName;
+    boolean internationalTours;
+    boolean domesticTours;
+    boolean onlineBooking;
+    boolean customerSupport;
+    String website;
+    String contactEmail;
+    String phoneNumber;
+    int rating;
+    int totalCustomers;
     String agencyStatus;
-	Package tourPackage;
 
-    public void getTourismAngadiDetails(){
+    Package pkg;
 
-        System.out.println("-------");
-        System.out.println("The TourismAngadi details : ");
-        System.out.println("The agencyName : "+this.agencyName);
-        System.out.println("The ownerName : "+this.ownerName);
-        System.out.println("The location : "+this.location);
-        System.out.println("The contactNumber : "+this.contactNumber);
-        System.out.println("The email : "+this.email);
-        System.out.println("The website : "+this.website);
-        System.out.println("The establishedYear : "+this.establishedYear);
-        System.out.println("The totalEmployees : "+this.totalEmployees);
-        System.out.println("The specialization : "+this.specialization);
-        System.out.println("The domesticTours : "+this.domesticTours);
-        System.out.println("The internationalTours : "+this.internationalTours);
-        System.out.println("The onlineBooking : "+this.onlineBooking);
-        System.out.println("The hotelBooking : "+this.hotelBooking);
-        System.out.println("The flightBooking : "+this.flightBooking);
-        System.out.println("The openingTime : "+this.openingTime);
-        System.out.println("The closingTime : "+this.closingTime);
-        System.out.println("The annualRevenue : "+this.annualRevenue);
-        System.out.println("The licenseNumber : "+this.licenseNumber);
-        System.out.println("The agencyStatus : "+this.agencyStatus);
-		tourPackage.getPackageDetails();
+    public TourismAngadi(int agencyId,String agencyName,String ownerName,
+    String location,String country,int establishedYear,int totalEmployees,
+    int totalPackages,double annualRevenue,String managerName,
+    boolean internationalTours,boolean domesticTours,
+    boolean onlineBooking,boolean customerSupport,
+    String website,String contactEmail,String phoneNumber,
+    int rating,int totalCustomers,String agencyStatus,
+    Package pkg){
+
+        this.agencyId=agencyId;
+        this.agencyName=agencyName;
+        this.ownerName=ownerName;
+        this.location=location;
+        this.country=country;
+        this.establishedYear=establishedYear;
+        this.totalEmployees=totalEmployees;
+        this.totalPackages=totalPackages;
+        this.annualRevenue=annualRevenue;
+        this.managerName=managerName;
+        this.internationalTours=internationalTours;
+        this.domesticTours=domesticTours;
+        this.onlineBooking=onlineBooking;
+        this.customerSupport=customerSupport;
+        this.website=website;
+        this.contactEmail=contactEmail;
+        this.phoneNumber=phoneNumber;
+        this.rating=rating;
+        this.totalCustomers=totalCustomers;
+        this.agencyStatus=agencyStatus;
+        this.pkg=pkg;
+    }
+
+    public void getTourismDetails(){
+
+        System.out.println("------ TourismAngadi Details ------");
+        System.out.println("agencyId : "+this.agencyId);
+        System.out.println("agencyName : "+this.agencyName);
+        System.out.println("ownerName : "+this.ownerName);
+        System.out.println("location : "+this.location);
+        System.out.println("country : "+this.country);
+        System.out.println("establishedYear : "+this.establishedYear);
+        System.out.println("totalEmployees : "+this.totalEmployees);
+        System.out.println("totalPackages : "+this.totalPackages);
+        System.out.println("annualRevenue : "+this.annualRevenue);
+        System.out.println("managerName : "+this.managerName);
+        System.out.println("internationalTours : "+this.internationalTours);
+        System.out.println("domesticTours : "+this.domesticTours);
+        System.out.println("onlineBooking : "+this.onlineBooking);
+        System.out.println("customerSupport : "+this.customerSupport);
+        System.out.println("website : "+this.website);
+        System.out.println("contactEmail : "+this.contactEmail);
+        System.out.println("phoneNumber : "+this.phoneNumber);
+        System.out.println("rating : "+this.rating);
+        System.out.println("totalCustomers : "+this.totalCustomers);
+        System.out.println("agencyStatus : "+this.agencyStatus);
+
+        pkg.getPackageDetails();
     }
 }

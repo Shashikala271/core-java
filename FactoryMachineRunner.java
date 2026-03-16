@@ -1,55 +1,31 @@
 class FactoryMachineRunner {
 
-    public static void main(String[] machineinfo) {
+    public static void main(String[] mach) {
 
-        Factory factory = new Factory();
+        Machine machine = new Machine(
+        101,"Lathe Machine","Cutting","TATA",
+        500,20,800.5,"Blue",
+        true,true,"Steel","LM-500",
+        2020,250000,
+        "India",3,
+        true,"Monthly",
+        "Ravi","Active");
 
-        factory.factoryId = 1;
-        factory.factoryName = "ABC Manufacturing";
-        factory.location = "Industrial Area";
-        factory.city = "Bangalore";
-        factory.state = "Karnataka";
-        factory.country = "India";
-        factory.totalEmployees = 300;
-        factory.totalMachines = 120;
-        factory.factoryType = "Automobile";
-        factory.productType = "Car Parts";
-        factory.openingTime = "8 AM";
-        factory.closingTime = "8 PM";
-        factory.hasSafetySystem = true;
-        factory.hasPowerBackup = true;
-        factory.hasAutomation = true;
-        factory.managerName = "Ramesh";
-        factory.establishedYear = 2005;
-        factory.contactNumber = "9876543210";
-        factory.dailyProduction = 5000;
-        factory.annualRevenue = 80000000;
-
-        
-
-
-        Machine machine = new Machine();
-        factory.machine=machine;
-        machine.machineId = 101;
-        machine.machineName = "CNC Machine";
-        machine.machineType = "Cutting";
-        machine.manufacturer = "Bosch";
-        machine.modelNumber = "CNC-500";
-        machine.machineCategory = "Industrial";
-        machine.machinePrice = 1500000;
-        machine.machineWeight = 1200;
-        machine.powerRequirement = "440V";
-        machine.operatingSystem = "Embedded";
-        machine.isAutomatic = true;
-        machine.isPortable = false;
-        machine.isUnderWarranty = true;
-        machine.warrantyYears = 3;
-        machine.installationDate = "2023";
-        machine.lastServiceDate = "2025";
-        machine.operatorName = "Suresh";
-        machine.machineStatus = "Running";
-        machine.productionCapacity = 200;
-        machine.safetyLevel = "High";
+        Factory factory = new Factory(
+        1,"TATA Manufacturing",
+        "Industrial Area",
+        "Bangalore",
+        "Karnataka",
+        "India",
+        10,200,500,
+        5,
+        "9:00 AM","6:00 PM",
+        true,true,true,true,
+        "Ratan Tata",
+        1995,
+        "9876543210",
+        100000000,
+        machine);
 
         factory.getFactoryDetails();
     }

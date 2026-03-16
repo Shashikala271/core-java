@@ -20,7 +20,37 @@ class BigDaddy {
     int establishedYear;
     String contactNumber;
     double annualRevenue;
-	Casino casino;
+
+    Casino casino;
+
+    public BigDaddy(int casinoId,String casinoName,String location,String city,String state,
+    String country,int totalFloors,int totalGames,int totalTables,int totalEmployees,
+    String openingTime,String closingTime,boolean hasRestaurant,boolean hasBar,
+    boolean hasLiveMusic,boolean hasVIPRoom,String ownerName,int establishedYear,
+    String contactNumber,double annualRevenue,Casino casino){
+
+        this.casinoId=casinoId;
+        this.casinoName=casinoName;
+        this.location=location;
+        this.city=city;
+        this.state=state;
+        this.country=country;
+        this.totalFloors=totalFloors;
+        this.totalGames=totalGames;
+        this.totalTables=totalTables;
+        this.totalEmployees=totalEmployees;
+        this.openingTime=openingTime;
+        this.closingTime=closingTime;
+        this.hasRestaurant=hasRestaurant;
+        this.hasBar=hasBar;
+        this.hasLiveMusic=hasLiveMusic;
+        this.hasVIPRoom=hasVIPRoom;
+        this.ownerName=ownerName;
+        this.establishedYear=establishedYear;
+        this.contactNumber=contactNumber;
+        this.annualRevenue=annualRevenue;
+        this.casino=casino;
+    }
 
     public void getBigDaddyDetails(){
 
@@ -45,6 +75,7 @@ class BigDaddy {
         System.out.println("The establishedYear : "+this.establishedYear);
         System.out.println("The contactNumber : "+this.contactNumber);
         System.out.println("The annualRevenue : "+this.annualRevenue);
-		casino.getCasinoDetails();
+
+        casino.getCasinoDetails();
     }
 }

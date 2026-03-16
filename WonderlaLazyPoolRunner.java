@@ -1,56 +1,38 @@
 class WonderlaLazyPoolRunner {
 
-    public static void main(String[] poolinfo) {
+    public static void main(String[] game) {
 
-        Wonderla wonderla = new Wonderla();
+        LazyPool pool = new LazyPool(
+        101,"Lazy River","Fresh Water",
+        300.5,4.5,500,
+        true,true,true,
+        "Water Park Section",
+        "10:30 AM","5:30 PM",
+        "Weekly",
+        "25°C",
+        8,
+        "Circular",
+        "Concrete",
+        2015,
+        200000,
+        "Active");
 
-        wonderla.parkId = 1;
-        wonderla.parkName = "Wonderla Amusement Park";
-        wonderla.location = "Mysore Road";
-        wonderla.city = "Bangalore";
-        wonderla.state = "Karnataka";
-        wonderla.country = "India";
-        wonderla.totalRides = 60;
-        wonderla.totalPools = 10;
-        wonderla.dailyVisitors = 5000;
-        wonderla.openingTime = "11 AM";
-        wonderla.closingTime = "6 PM";
-        wonderla.hasWaterRides = true;
-        wonderla.hasDryRides = true;
-        wonderla.hasFoodCourt = true;
-        wonderla.hasLockerFacility = true;
-        wonderla.parkManager = "Rakesh";
-        wonderla.establishedYear = 2005;
-        wonderla.contactNumber = "9876543210";
-        wonderla.ticketPrice = 1500;
-        wonderla.annualRevenue = 200000000;
+        Wonderla park = new Wonderla(
+        1,"Wonderla Amusement Park",
+        "Mysore Road",
+        "Bangalore",
+        "Karnataka",
+        "India",
+        60,10,8000,
+        400,
+        "10:30 AM","6:00 PM",
+        true,true,true,true,
+        "Wonderla Holidays Ltd",
+        2005,
+        "08012345678",
+        150000000,
+        pool);
 
-        
-
-
-        LazyPool pool = new LazyPool();
-        wonderla.pool=pool;
-        pool.poolId = 101;
-        pool.poolName = "Lazy River Pool";
-        pool.poolType = "Water Ride";
-        pool.poolLength = 300;
-        pool.poolWidth = 20;
-        pool.poolDepth = 1.2;
-        pool.maxCapacity = 200;
-        pool.waterTemperature = "25°C";
-        pool.hasWaveSystem = false;
-        pool.hasLifeGuard = true;
-        pool.hasMusicSystem = true;
-        pool.poolLocation = "Water Zone";
-        pool.openingTime = "11 AM";
-        pool.closingTime = "5:30 PM";
-        pool.maintenanceSchedule = "Weekly";
-        pool.waterSource = "Filtered Water";
-        pool.isHeated = false;
-        pool.safetyLevel = "High";
-        pool.popularityRank = 1;
-        pool.poolStatus = "Open";
-
-        wonderla.getWonderlaDetails();
+        park.getWonderlaDetails();
     }
 }

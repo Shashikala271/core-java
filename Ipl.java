@@ -1,51 +1,83 @@
 class Ipl {
 
-    int teamId;
-    String teamName;
-    String city;
-    String homeGround;
-    String ownerName;
-    String captainName;
-    String coachName;
-    int totalPlayers;
-    int championshipsWon;
-    int matchesPlayed;
-    int matchesWon;
-    int matchesLost;
-    String teamColor;
-    String sponsorName;
-    int establishedYear;
-    boolean hasInternationalPlayers;
-    boolean hasTrophy;
-    String teamManager;
-    double teamValue;
+    int leagueId;
     String leagueName;
-	Player player;
+    String organizer;
+    String country;
+    int totalTeams;
+    int totalMatches;
+    int seasonYear;
+    String sponsor;
+    String hostCity;
+    String startDate;
+    String endDate;
+    boolean hasDRS;
+    boolean hasThirdUmpire;
+    boolean hasStrategicTimeout;
+    boolean isInternational;
+    String chairman;
+    int foundedYear;
+    String officialWebsite;
+    double prizeMoney;
+    String status;
+
+    Player player;
+
+    public Ipl(int leagueId,String leagueName,String organizer,String country,
+    int totalTeams,int totalMatches,int seasonYear,String sponsor,
+    String hostCity,String startDate,String endDate,boolean hasDRS,
+    boolean hasThirdUmpire,boolean hasStrategicTimeout,boolean isInternational,
+    String chairman,int foundedYear,String officialWebsite,
+    double prizeMoney,String status,Player player){
+
+        this.leagueId=leagueId;
+        this.leagueName=leagueName;
+        this.organizer=organizer;
+        this.country=country;
+        this.totalTeams=totalTeams;
+        this.totalMatches=totalMatches;
+        this.seasonYear=seasonYear;
+        this.sponsor=sponsor;
+        this.hostCity=hostCity;
+        this.startDate=startDate;
+        this.endDate=endDate;
+        this.hasDRS=hasDRS;
+        this.hasThirdUmpire=hasThirdUmpire;
+        this.hasStrategicTimeout=hasStrategicTimeout;
+        this.isInternational=isInternational;
+        this.chairman=chairman;
+        this.foundedYear=foundedYear;
+        this.officialWebsite=officialWebsite;
+        this.prizeMoney=prizeMoney;
+        this.status=status;
+        this.player=player;
+    }
 
     public void getIplDetails(){
 
-        System.out.println("-------");
-        System.out.println("The IPL Team details : ");
-        System.out.println("The teamName : "+this.teamName);
-        System.out.println("The city : "+this.city);
-        System.out.println("The homeGround : "+this.homeGround);
-        System.out.println("The ownerName : "+this.ownerName);
-        System.out.println("The captainName : "+this.captainName);
-        System.out.println("The coachName : "+this.coachName);
-        System.out.println("The totalPlayers : "+this.totalPlayers);
-        System.out.println("The championshipsWon : "+this.championshipsWon);
-        System.out.println("The matchesPlayed : "+this.matchesPlayed);
-        System.out.println("The matchesWon : "+this.matchesWon);
-        System.out.println("The matchesLost : "+this.matchesLost);
-        System.out.println("The teamColor : "+this.teamColor);
-        System.out.println("The sponsorName : "+this.sponsorName);
-        System.out.println("The establishedYear : "+this.establishedYear);
-        System.out.println("The hasInternationalPlayers : "+this.hasInternationalPlayers);
-        System.out.println("The hasTrophy : "+this.hasTrophy);
-        System.out.println("The teamManager : "+this.teamManager);
-        System.out.println("The teamValue : "+this.teamValue);
-        System.out.println("The leagueName : "+this.leagueName);
-		player.getPlayerDetails();
-		
+        System.out.println("------");
+        System.out.println("IPL Details");
+        System.out.println("leagueId : "+this.leagueId);
+        System.out.println("leagueName : "+this.leagueName);
+        System.out.println("organizer : "+this.organizer);
+        System.out.println("country : "+this.country);
+        System.out.println("totalTeams : "+this.totalTeams);
+        System.out.println("totalMatches : "+this.totalMatches);
+        System.out.println("seasonYear : "+this.seasonYear);
+        System.out.println("sponsor : "+this.sponsor);
+        System.out.println("hostCity : "+this.hostCity);
+        System.out.println("startDate : "+this.startDate);
+        System.out.println("endDate : "+this.endDate);
+        System.out.println("hasDRS : "+this.hasDRS);
+        System.out.println("hasThirdUmpire : "+this.hasThirdUmpire);
+        System.out.println("hasStrategicTimeout : "+this.hasStrategicTimeout);
+        System.out.println("isInternational : "+this.isInternational);
+        System.out.println("chairman : "+this.chairman);
+        System.out.println("foundedYear : "+this.foundedYear);
+        System.out.println("officialWebsite : "+this.officialWebsite);
+        System.out.println("prizeMoney : "+this.prizeMoney);
+        System.out.println("status : "+this.status);
+
+        player.getPlayerDetails();
     }
 }

@@ -1,53 +1,82 @@
-class Train{
+class Train {
 
-int trainId;
-String trainName;
-String sourceStation;
-String destinationStation;
-String trainType;
-int totalSeats;
-String departureTime;
-String arrivalTime;
-int travelDuration;
-double ticketPrice;
-boolean isRunning;
-boolean hasAC;
-boolean hasSleeper;
-String operatingZone;
-int totalStops;
-String trainStatus;
-int totalEnginePower;
-String routeMap;
-String managerName;
-Boggy boggy;
+    int trainId;
+    String trainName;
+    String source;
+    String destination;
+    String trainType;
+    int totalBogie;
+    int totalSeats;
+    int speed;
+    int totalStaff;
+    String departureTime;
+    String arrivalTime;
+    boolean hasPantry;
+    boolean hasSleeper;
+    boolean hasAC;
+    boolean hasWifi;
+    String operatorName;
+    int establishedYear;
+    String contactNumber;
+    double ticketRevenue;
+    String status;
 
+    Bogie bogie;
 
-public void getTrainDetails(){
+    public Train(int trainId,String trainName,String source,String destination,
+    String trainType,int totalBogie,int totalSeats,int speed,int totalStaff,
+    String departureTime,String arrivalTime,boolean hasPantry,boolean hasSleeper,
+    boolean hasAC,boolean hasWifi,String operatorName,int establishedYear,
+    String contactNumber,double ticketRevenue,String status,Bogie bogie){
 
-System.out.println("--------------");
-System.out.println("The Train details: ");
-System.out.println("The Train id : "+this.trainId);
-System.out.println("The Train name :"+this.trainName);
-System.out.println("The train sourceStation is : "+this.sourceStation);
-System.out.println("The train destinationStation is: "+this.destinationStation);
-System.out.println("The trainType is : "+this.trainType);
-//System.out.println("The totalBogies: "+this.totalBogies);
-System.out.println("The total seats : "+this.totalSeats);
-System.out.println("The train departureTime: "+this.departureTime);
-System.out.println("The train arrivalTime : "+this.arrivalTime);
-System.out.println("The train travelDuration : "+this.travelDuration);
-System.out.println("The train ticketPrice: "+this.ticketPrice);
-System.out.println("The train isRunning: "+this.isRunning);
-System.out.println("The train hasAC : "+this.hasAC);
-System.out.println("The train hasSleeper : "+this.hasSleeper);
-System.out.println("The train operatingZone: "+this.operatingZone);
-System.out.println("The  train totalStops: "+this.totalStops);
-System.out.println("The trainStatus: "+this.trainStatus);
-System.out.println("The totalEnginePower : "+this.totalEnginePower);
-System.out.println("The train routeMap: "+this.routeMap);
-System.out.println("The train managerName: "+this.managerName);
+        this.trainId=trainId;
+        this.trainName=trainName;
+        this.source=source;
+        this.destination=destination;
+        this.trainType=trainType;
+        this.totalBogie=totalBogie;
+        this.totalSeats=totalSeats;
+        this.speed=speed;
+        this.totalStaff=totalStaff;
+        this.departureTime=departureTime;
+        this.arrivalTime=arrivalTime;
+        this.hasPantry=hasPantry;
+        this.hasSleeper=hasSleeper;
+        this.hasAC=hasAC;
+        this.hasWifi=hasWifi;
+        this.operatorName=operatorName;
+        this.establishedYear=establishedYear;
+        this.contactNumber=contactNumber;
+        this.ticketRevenue=ticketRevenue;
+        this.status=status;
+        this.bogie=bogie;
+    }
 
-boggy.getBoggyDetails();
-}
+    public void getTrainDetails(){
 
+        System.out.println("-------");
+        System.out.println("Train Details");
+        System.out.println("trainId : "+this.trainId);
+        System.out.println("trainName : "+this.trainName);
+        System.out.println("source : "+this.source);
+        System.out.println("destination : "+this.destination);
+        System.out.println("trainType : "+this.trainType);
+        System.out.println("totalBogie : "+this.totalBogie);
+        System.out.println("totalSeats : "+this.totalSeats);
+        System.out.println("speed : "+this.speed);
+        System.out.println("totalStaff : "+this.totalStaff);
+        System.out.println("departureTime : "+this.departureTime);
+        System.out.println("arrivalTime : "+this.arrivalTime);
+        System.out.println("hasPantry : "+this.hasPantry);
+        System.out.println("hasSleeper : "+this.hasSleeper);
+        System.out.println("hasAC : "+this.hasAC);
+        System.out.println("hasWifi : "+this.hasWifi);
+        System.out.println("operatorName : "+this.operatorName);
+        System.out.println("establishedYear : "+this.establishedYear);
+        System.out.println("contactNumber : "+this.contactNumber);
+        System.out.println("ticketRevenue : "+this.ticketRevenue);
+        System.out.println("status : "+this.status);
+
+        bogie.getBogieDetails();
+    }
 }

@@ -1,55 +1,45 @@
 class UniverseEarthRunner {
 
-    public static void main(String[] eart) {
+    public static void main(String[] life) {
 
-        Universe universe = new Universe();
+        Earth earth = new Earth(
+        3,"Earth",
+        12742,
+        5.97,
+        9.8,
+        510000000,
+        148000000,
+        361000000,
+        800000000,
+        195,
+        true,true,true,
+        "Nitrogen & Oxygen",
+        15,
+        5,
+        7,
+        "Milky Way",
+        "Solar System",
+        "Active");
 
-        universe.universeId = 1;
-        universe.universeName = "Observable Universe";
-        universe.ageOfUniverse = 13.8;
-        universe.discoveredBy = "Edwin Hubble";
-        universe.galaxyType = "Spiral";
-        universe.totalGalaxies = 2000000000;
-        universe.totalStars = 1000000000000L;
-        universe.totalPlanets = 500000000000L;
-        universe.hasBlackHoles = true;
-        universe.hasDarkMatter = true;
-        universe.hasDarkEnergy = true;
-        universe.largestGalaxy = "IC 1101";
-        universe.nearestGalaxy = "Andromeda";
-        universe.expansionTheory = "Big Bang";
-        universe.famousScientist = "Stephen Hawking";
-        universe.observationMethod = "Telescope";
-        universe.researchOrganization = "NASA";
-        universe.discoveryYear = 1929;
-        universe.universeShape = "Flat";
-        universe.universeStatus = "Expanding";
-
-        
-
-
-        Earth earth = new Earth();
-        universe.earth=earth;
-        earth.planetId = 3;
-        earth.planetName = "Earth";
-        earth.galaxyName = "Milky Way";
-        earth.solarSystem = "Solar System";
-        earth.ageOfEarth = 4.5;
-        earth.diameter = 12742;
-        earth.mass = 5.97;
-        earth.numberOfContinents = 7;
-        earth.numberOfOceans = 5;
-        earth.hasLife = true;
-        earth.hasAtmosphere = true;
-        earth.hasWater = true;
-        earth.largestContinent = "Asia";
-        earth.largestOcean = "Pacific Ocean";
-        earth.population = 800000000;
-        earth.planetType = "Terrestrial";
-        earth.rotationPeriod = "24 hours";
-        earth.revolutionPeriod = "365 days";
-        earth.naturalSatellite = "Moon";
-        earth.planetStatus = "Habitable";
+        Universe universe = new Universe(
+        1,"Observable Universe",
+        13.8,
+        2000000000L,
+        1000000000000L,
+        800000000000L,
+        "IC 1101",
+        "Segue 2",
+        70.0,
+        true,true,true,
+        "Edwin Hubble",
+        1929,
+        "NASA",
+        "Astronomical Observation",
+        "Hubble Telescope",
+        "Cosmic Microwave Background",
+        "Dark Energy",
+        "Expanding",
+        earth);
 
         universe.getUniverseDetails();
     }

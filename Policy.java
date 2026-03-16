@@ -4,45 +4,75 @@ class Policy {
     String policyName;
     String policyType;
     String department;
-    String introducedBy;
-    int introducedYear;
-    String targetSector;
-    String beneficiaryGroup;
-    double budgetAllocated;
+    String launchDate;
+    String targetGroup;
+    double budget;
     int durationYears;
-    boolean nationwidePolicy;
-    boolean statePolicy;
-    boolean subsidyProvided;
-    boolean loanFacility;
-    String eligibilityCriteria;
-    String applicationMode;
-    String approvalAuthority;
-    int popularityRank;
-    String policyDescription;
+    boolean nationwide;
+    boolean stateLevel;
+    boolean subsidyAvailable;
+    String ministerName;
+    String objective;
+    String implementationAgency;
+    int beneficiaries;
+    int rating;
+    String policyCategory;
+    String policyImpact;
+    String country;
     String policyStatus;
+
+    public Policy(int policyId,String policyName,String policyType,
+    String department,String launchDate,String targetGroup,
+    double budget,int durationYears,boolean nationwide,
+    boolean stateLevel,boolean subsidyAvailable,String ministerName,
+    String objective,String implementationAgency,int beneficiaries,
+    int rating,String policyCategory,String policyImpact,
+    String country,String policyStatus){
+
+        this.policyId=policyId;
+        this.policyName=policyName;
+        this.policyType=policyType;
+        this.department=department;
+        this.launchDate=launchDate;
+        this.targetGroup=targetGroup;
+        this.budget=budget;
+        this.durationYears=durationYears;
+        this.nationwide=nationwide;
+        this.stateLevel=stateLevel;
+        this.subsidyAvailable=subsidyAvailable;
+        this.ministerName=ministerName;
+        this.objective=objective;
+        this.implementationAgency=implementationAgency;
+        this.beneficiaries=beneficiaries;
+        this.rating=rating;
+        this.policyCategory=policyCategory;
+        this.policyImpact=policyImpact;
+        this.country=country;
+        this.policyStatus=policyStatus;
+    }
 
     public void getPolicyDetails(){
 
-        System.out.println("-------");
-        System.out.println("The Policy details : ");
-        System.out.println("The policyName : "+this.policyName);
-        System.out.println("The policyType : "+this.policyType);
-        System.out.println("The department : "+this.department);
-        System.out.println("The introducedBy : "+this.introducedBy);
-        System.out.println("The introducedYear : "+this.introducedYear);
-        System.out.println("The targetSector : "+this.targetSector);
-        System.out.println("The beneficiaryGroup : "+this.beneficiaryGroup);
-        System.out.println("The budgetAllocated : "+this.budgetAllocated);
-        System.out.println("The durationYears : "+this.durationYears);
-        System.out.println("The nationwidePolicy : "+this.nationwidePolicy);
-        System.out.println("The statePolicy : "+this.statePolicy);
-        System.out.println("The subsidyProvided : "+this.subsidyProvided);
-        System.out.println("The loanFacility : "+this.loanFacility);
-        System.out.println("The eligibilityCriteria : "+this.eligibilityCriteria);
-        System.out.println("The applicationMode : "+this.applicationMode);
-        System.out.println("The approvalAuthority : "+this.approvalAuthority);
-        System.out.println("The popularityRank : "+this.popularityRank);
-        System.out.println("The policyDescription : "+this.policyDescription);
-        System.out.println("The policyStatus : "+this.policyStatus);
+        System.out.println("------ Policy Details ------");
+        System.out.println("policyId : "+this.policyId);
+        System.out.println("policyName : "+this.policyName);
+        System.out.println("policyType : "+this.policyType);
+        System.out.println("department : "+this.department);
+        System.out.println("launchDate : "+this.launchDate);
+        System.out.println("targetGroup : "+this.targetGroup);
+        System.out.println("budget : "+this.budget);
+        System.out.println("durationYears : "+this.durationYears);
+        System.out.println("nationwide : "+this.nationwide);
+        System.out.println("stateLevel : "+this.stateLevel);
+        System.out.println("subsidyAvailable : "+this.subsidyAvailable);
+        System.out.println("ministerName : "+this.ministerName);
+        System.out.println("objective : "+this.objective);
+        System.out.println("implementationAgency : "+this.implementationAgency);
+        System.out.println("beneficiaries : "+this.beneficiaries);
+        System.out.println("rating : "+this.rating);
+        System.out.println("policyCategory : "+this.policyCategory);
+        System.out.println("policyImpact : "+this.policyImpact);
+        System.out.println("country : "+this.country);
+        System.out.println("policyStatus : "+this.policyStatus);
     }
 }

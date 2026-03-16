@@ -1,50 +1,84 @@
 class NewsPaper {
 
-    int paperId;
-    String paperName;
-    String editorName;
+    int newspaperId;
+    String newspaperName;
     String publisherName;
-    int establishedYear;
     String headquarters;
-    String language;
-    int dailyCirculation;
     String country;
-    String printingCity;
-    boolean hasOnlineEdition;
-    boolean hasSundayEdition;
+    int establishedYear;
+    int circulation;
+    int totalEmployees;
+    double annualRevenue;
+    String chiefEditor;
+    boolean hasDigitalEdition;
+    boolean publishesDaily;
     boolean hasMobileApp;
+    boolean internationalEdition;
     String website;
     String contactEmail;
-    double pricePerCopy;
     int totalPages;
-    String publicationTime;
-    int totalEmployees;
-    String paperStatus;
-	Article article;
+    String language;
+    int readership;
+    String newspaperStatus;
+
+    Article article;
+
+    public NewsPaper(int newspaperId,String newspaperName,
+    String publisherName,String headquarters,String country,
+    int establishedYear,int circulation,int totalEmployees,
+    double annualRevenue,String chiefEditor,boolean hasDigitalEdition,
+    boolean publishesDaily,boolean hasMobileApp,
+    boolean internationalEdition,String website,String contactEmail,
+    int totalPages,String language,int readership,
+    String newspaperStatus,Article article){
+
+        this.newspaperId=newspaperId;
+        this.newspaperName=newspaperName;
+        this.publisherName=publisherName;
+        this.headquarters=headquarters;
+        this.country=country;
+        this.establishedYear=establishedYear;
+        this.circulation=circulation;
+        this.totalEmployees=totalEmployees;
+        this.annualRevenue=annualRevenue;
+        this.chiefEditor=chiefEditor;
+        this.hasDigitalEdition=hasDigitalEdition;
+        this.publishesDaily=publishesDaily;
+        this.hasMobileApp=hasMobileApp;
+        this.internationalEdition=internationalEdition;
+        this.website=website;
+        this.contactEmail=contactEmail;
+        this.totalPages=totalPages;
+        this.language=language;
+        this.readership=readership;
+        this.newspaperStatus=newspaperStatus;
+        this.article=article;
+    }
 
     public void getNewsPaperDetails(){
 
-        System.out.println("-------");
-        System.out.println("The NewsPaper details : ");
-        System.out.println("The paperName : "+this.paperName);
-        System.out.println("The editorName : "+this.editorName);
-        System.out.println("The publisherName : "+this.publisherName);
-        System.out.println("The establishedYear : "+this.establishedYear);
-        System.out.println("The headquarters : "+this.headquarters);
-        System.out.println("The language : "+this.language);
-        System.out.println("The dailyCirculation : "+this.dailyCirculation);
-        System.out.println("The country : "+this.country);
-        System.out.println("The printingCity : "+this.printingCity);
-        System.out.println("The hasOnlineEdition : "+this.hasOnlineEdition);
-        System.out.println("The hasSundayEdition : "+this.hasSundayEdition);
-        System.out.println("The hasMobileApp : "+this.hasMobileApp);
-        System.out.println("The website : "+this.website);
-        System.out.println("The contactEmail : "+this.contactEmail);
-        System.out.println("The pricePerCopy : "+this.pricePerCopy);
-        System.out.println("The totalPages : "+this.totalPages);
-        System.out.println("The publicationTime : "+this.publicationTime);
-        System.out.println("The totalEmployees : "+this.totalEmployees);
-        System.out.println("The paperStatus : "+this.paperStatus);
-		Article.getArticleDetails();
+        System.out.println("------ Newspaper Details ------");
+        System.out.println("newspaperId : "+this.newspaperId);
+        System.out.println("newspaperName : "+this.newspaperName);
+        System.out.println("publisherName : "+this.publisherName);
+        System.out.println("headquarters : "+this.headquarters);
+        System.out.println("country : "+this.country);
+        System.out.println("establishedYear : "+this.establishedYear);
+        System.out.println("circulation : "+this.circulation);
+        System.out.println("totalEmployees : "+this.totalEmployees);
+        System.out.println("annualRevenue : "+this.annualRevenue);
+        System.out.println("chiefEditor : "+this.chiefEditor);
+        System.out.println("hasDigitalEdition : "+this.hasDigitalEdition);
+        System.out.println("publishesDaily : "+this.publishesDaily);
+        System.out.println("hasMobileApp : "+this.hasMobileApp);
+        System.out.println("internationalEdition : "+this.internationalEdition);
+        System.out.println("website : "+this.website);
+        System.out.println("contactEmail : "+this.contactEmail);
+        System.out.println("totalPages : "+this.totalPages);
+        System.out.println("language : "+this.language);
+        System.out.println("readership : "+this.readership);
+        System.out.println("newspaperStatus : "+this.newspaperStatus);
+
+        article.getArticleDetails();
     }
 }

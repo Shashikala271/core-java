@@ -1,50 +1,84 @@
 class VVPuram {
 
-    int areaId;
-    String areaName;
+    int streetId;
+    String streetName;
+    String location;
     String city;
     String state;
     String country;
-    String famousFor;
+    int establishedYear;
     int totalStalls;
-    int totalVisitorsPerDay;
-    String nearestMetro;
-    String nearestBusStop;
-    boolean nightFoodStreet;
-    boolean vegetarianFoods;
-    boolean sweetShops;
-    boolean streetPerformances;
-    String peakSeason;
+    int dailyVisitors;
+    double annualRevenue;
+    String famousFor;
+    boolean nightMarket;
+    boolean touristSpot;
+    boolean parkingAvailable;
+    boolean securityAvailable;
     String openingTime;
     String closingTime;
-    int establishedYear;
-    String localAuthority;
-    String areaStatus;
-	FoodStreet street;
+    int rating;
+    String managingAuthority;
+    String streetStatus;
+
+    FoodStreet foodStreet;
+
+    public VVPuram(int streetId,String streetName,String location,
+    String city,String state,String country,int establishedYear,
+    int totalStalls,int dailyVisitors,double annualRevenue,
+    String famousFor,boolean nightMarket,boolean touristSpot,
+    boolean parkingAvailable,boolean securityAvailable,
+    String openingTime,String closingTime,int rating,
+    String managingAuthority,String streetStatus,
+    FoodStreet foodStreet){
+
+        this.streetId=streetId;
+        this.streetName=streetName;
+        this.location=location;
+        this.city=city;
+        this.state=state;
+        this.country=country;
+        this.establishedYear=establishedYear;
+        this.totalStalls=totalStalls;
+        this.dailyVisitors=dailyVisitors;
+        this.annualRevenue=annualRevenue;
+        this.famousFor=famousFor;
+        this.nightMarket=nightMarket;
+        this.touristSpot=touristSpot;
+        this.parkingAvailable=parkingAvailable;
+        this.securityAvailable=securityAvailable;
+        this.openingTime=openingTime;
+        this.closingTime=closingTime;
+        this.rating=rating;
+        this.managingAuthority=managingAuthority;
+        this.streetStatus=streetStatus;
+        this.foodStreet=foodStreet;
+    }
 
     public void getVVPuramDetails(){
 
-        System.out.println("-------");
-        System.out.println("The VVPuram details : ");
-        System.out.println("The areaName : "+this.areaName);
-        System.out.println("The city : "+this.city);
-        System.out.println("The state : "+this.state);
-        System.out.println("The country : "+this.country);
-        System.out.println("The famousFor : "+this.famousFor);
-        System.out.println("The totalStalls : "+this.totalStalls);
-        System.out.println("The totalVisitorsPerDay : "+this.totalVisitorsPerDay);
-        System.out.println("The nearestMetro : "+this.nearestMetro);
-        System.out.println("The nearestBusStop : "+this.nearestBusStop);
-        System.out.println("The nightFoodStreet : "+this.nightFoodStreet);
-        System.out.println("The vegetarianFoods : "+this.vegetarianFoods);
-        System.out.println("The sweetShops : "+this.sweetShops);
-        System.out.println("The streetPerformances : "+this.streetPerformances);
-        System.out.println("The peakSeason : "+this.peakSeason);
-        System.out.println("The openingTime : "+this.openingTime);
-        System.out.println("The closingTime : "+this.closingTime);
-        System.out.println("The establishedYear : "+this.establishedYear);
-        System.out.println("The localAuthority : "+this.localAuthority);
-        System.out.println("The areaStatus : "+this.areaStatus);
-		street.getFoodStreetDetails();
+        System.out.println("------ VVPuram Food Street Details ------");
+        System.out.println("streetId : "+this.streetId);
+        System.out.println("streetName : "+this.streetName);
+        System.out.println("location : "+this.location);
+        System.out.println("city : "+this.city);
+        System.out.println("state : "+this.state);
+        System.out.println("country : "+this.country);
+        System.out.println("establishedYear : "+this.establishedYear);
+        System.out.println("totalStalls : "+this.totalStalls);
+        System.out.println("dailyVisitors : "+this.dailyVisitors);
+        System.out.println("annualRevenue : "+this.annualRevenue);
+        System.out.println("famousFor : "+this.famousFor);
+        System.out.println("nightMarket : "+this.nightMarket);
+        System.out.println("touristSpot : "+this.touristSpot);
+        System.out.println("parkingAvailable : "+this.parkingAvailable);
+        System.out.println("securityAvailable : "+this.securityAvailable);
+        System.out.println("openingTime : "+this.openingTime);
+        System.out.println("closingTime : "+this.closingTime);
+        System.out.println("rating : "+this.rating);
+        System.out.println("managingAuthority : "+this.managingAuthority);
+        System.out.println("streetStatus : "+this.streetStatus);
+
+        foodStreet.getFoodStreetDetails();
     }
 }

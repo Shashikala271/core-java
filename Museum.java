@@ -4,47 +4,80 @@ class Museum {
     String museumName;
     String location;
     String city;
+    String state;
     String country;
-    int establishedYear;
-    String founderName;
-    int totalGalleries;
     int totalArtifacts;
-    int dailyVisitors;
+    int totalVisitorsPerDay;
+    int totalStaff;
+    int establishedYear;
     String openingTime;
     String closingTime;
-    boolean hasGuideService;
-    boolean hasTicketSystem;
-    boolean hasSecurity;
-    String famousExhibit;
-    String museumType;
-    double ticketPrice;
+    boolean hasGuidedTours;
+    boolean hasSecuritySystem;
+    boolean hasDigitalDisplays;
+    boolean hasParking;
+    String directorName;
     String contactNumber;
-    String curatorName;
-	Diamond diamond;
+    double annualRevenue;
+    String museumStatus;
+
+    Diamond diamond;
+
+    public Museum(int museumId,String museumName,String location,String city,
+    String state,String country,int totalArtifacts,int totalVisitorsPerDay,
+    int totalStaff,int establishedYear,String openingTime,String closingTime,
+    boolean hasGuidedTours,boolean hasSecuritySystem,boolean hasDigitalDisplays,
+    boolean hasParking,String directorName,String contactNumber,
+    double annualRevenue,String museumStatus,Diamond diamond){
+
+        this.museumId=museumId;
+        this.museumName=museumName;
+        this.location=location;
+        this.city=city;
+        this.state=state;
+        this.country=country;
+        this.totalArtifacts=totalArtifacts;
+        this.totalVisitorsPerDay=totalVisitorsPerDay;
+        this.totalStaff=totalStaff;
+        this.establishedYear=establishedYear;
+        this.openingTime=openingTime;
+        this.closingTime=closingTime;
+        this.hasGuidedTours=hasGuidedTours;
+        this.hasSecuritySystem=hasSecuritySystem;
+        this.hasDigitalDisplays=hasDigitalDisplays;
+        this.hasParking=hasParking;
+        this.directorName=directorName;
+        this.contactNumber=contactNumber;
+        this.annualRevenue=annualRevenue;
+        this.museumStatus=museumStatus;
+        this.diamond=diamond;
+    }
 
     public void getMuseumDetails(){
 
-        System.out.println("-------");
-        System.out.println("The Museum details : ");
-        System.out.println("The museumName : "+this.museumName);
-        System.out.println("The location : "+this.location);
-        System.out.println("The city : "+this.city);
-        System.out.println("The country : "+this.country);
-        System.out.println("The establishedYear : "+this.establishedYear);
-        System.out.println("The founderName : "+this.founderName);
-        System.out.println("The totalGalleries : "+this.totalGalleries);
-        System.out.println("The totalArtifacts : "+this.totalArtifacts);
-        System.out.println("The dailyVisitors : "+this.dailyVisitors);
-        System.out.println("The openingTime : "+this.openingTime);
-        System.out.println("The closingTime : "+this.closingTime);
-        System.out.println("The hasGuideService : "+this.hasGuideService);
-        System.out.println("The hasTicketSystem : "+this.hasTicketSystem);
-        System.out.println("The hasSecurity : "+this.hasSecurity);
-        System.out.println("The famousExhibit : "+this.famousExhibit);
-        System.out.println("The museumType : "+this.museumType);
-        System.out.println("The ticketPrice : "+this.ticketPrice);
-        System.out.println("The contactNumber : "+this.contactNumber);
-        System.out.println("The curatorName : "+this.curatorName);
-		diamond.getDiamondDetails();
+        System.out.println("------");
+        System.out.println("Museum Details");
+        System.out.println("museumId : "+this.museumId);
+        System.out.println("museumName : "+this.museumName);
+        System.out.println("location : "+this.location);
+        System.out.println("city : "+this.city);
+        System.out.println("state : "+this.state);
+        System.out.println("country : "+this.country);
+        System.out.println("totalArtifacts : "+this.totalArtifacts);
+        System.out.println("totalVisitorsPerDay : "+this.totalVisitorsPerDay);
+        System.out.println("totalStaff : "+this.totalStaff);
+        System.out.println("establishedYear : "+this.establishedYear);
+        System.out.println("openingTime : "+this.openingTime);
+        System.out.println("closingTime : "+this.closingTime);
+        System.out.println("hasGuidedTours : "+this.hasGuidedTours);
+        System.out.println("hasSecuritySystem : "+this.hasSecuritySystem);
+        System.out.println("hasDigitalDisplays : "+this.hasDigitalDisplays);
+        System.out.println("hasParking : "+this.hasParking);
+        System.out.println("directorName : "+this.directorName);
+        System.out.println("contactNumber : "+this.contactNumber);
+        System.out.println("annualRevenue : "+this.annualRevenue);
+        System.out.println("museumStatus : "+this.museumStatus);
+
+        diamond.getDiamondDetails();
     }
 }

@@ -1,48 +1,80 @@
 class Syntax {
 
     int syntaxId;
-    String syntaxName;
-    String programmingLanguage;
-    String syntaxType;
-    String exampleCode;
-    String keywordUsed;
-    String operatorUsed;
-    String description;
-    boolean requiresSemicolon;
-    boolean usesBrackets;
-    boolean usesIndentation;
-    String complexityLevel;
-    String purpose;
-    String commonError;
-    String compilerMessage;
-    String documentationLink;
-    String supportedVersion;
-    String usageArea;
-    int popularityRank;
+    String languageName;
+    String variableDeclaration;
+    String loopType;
+    String conditionalStatement;
+    String functionDefinition;
+    String classDefinition;
+    String objectCreation;
+    String inheritanceSyntax;
+    String interfaceSyntax;
+    boolean supportsOOP;
+    boolean supportsFunctionalProgramming;
+    boolean supportsMultithreading;
+    String exceptionHandling;
+    String packageDeclaration;
+    String importStatement;
+    int version;
+    String compilerName;
+    String creatorName;
     String syntaxStatus;
+
+    public Syntax(int syntaxId,String languageName,String variableDeclaration,
+    String loopType,String conditionalStatement,String functionDefinition,
+    String classDefinition,String objectCreation,String inheritanceSyntax,
+    String interfaceSyntax,boolean supportsOOP,
+    boolean supportsFunctionalProgramming,boolean supportsMultithreading,
+    String exceptionHandling,String packageDeclaration,
+    String importStatement,int version,String compilerName,
+    String creatorName,String syntaxStatus){
+
+        this.syntaxId=syntaxId;
+        this.languageName=languageName;
+        this.variableDeclaration=variableDeclaration;
+        this.loopType=loopType;
+        this.conditionalStatement=conditionalStatement;
+        this.functionDefinition=functionDefinition;
+        this.classDefinition=classDefinition;
+        this.objectCreation=objectCreation;
+        this.inheritanceSyntax=inheritanceSyntax;
+        this.interfaceSyntax=interfaceSyntax;
+        this.supportsOOP=supportsOOP;
+        this.supportsFunctionalProgramming=supportsFunctionalProgramming;
+        this.supportsMultithreading=supportsMultithreading;
+        this.exceptionHandling=exceptionHandling;
+        this.packageDeclaration=packageDeclaration;
+        this.importStatement=importStatement;
+        this.version=version;
+        this.compilerName=compilerName;
+        this.creatorName=creatorName;
+        this.syntaxStatus=syntaxStatus;
+    }
 
     public void getSyntaxDetails(){
 
-        System.out.println("-------");
-        System.out.println("The Syntax details : ");
-        System.out.println("The syntaxName : "+this.syntaxName);
-        System.out.println("The programmingLanguage : "+this.programmingLanguage);
-        System.out.println("The syntaxType : "+this.syntaxType);
-        System.out.println("The exampleCode : "+this.exampleCode);
-        System.out.println("The keywordUsed : "+this.keywordUsed);
-        System.out.println("The operatorUsed : "+this.operatorUsed);
-        System.out.println("The description : "+this.description);
-        System.out.println("The requiresSemicolon : "+this.requiresSemicolon);
-        System.out.println("The usesBrackets : "+this.usesBrackets);
-        System.out.println("The usesIndentation : "+this.usesIndentation);
-        System.out.println("The complexityLevel : "+this.complexityLevel);
-        System.out.println("The purpose : "+this.purpose);
-        System.out.println("The commonError : "+this.commonError);
-        System.out.println("The compilerMessage : "+this.compilerMessage);
-        System.out.println("The documentationLink : "+this.documentationLink);
-        System.out.println("The supportedVersion : "+this.supportedVersion);
-        System.out.println("The usageArea : "+this.usageArea);
-        System.out.println("The popularityRank : "+this.popularityRank);
-        System.out.println("The syntaxStatus : "+this.syntaxStatus);
+        System.out.println("------");
+        System.out.println("Syntax Details");
+        System.out.println("syntaxId : "+this.syntaxId);
+        System.out.println("languageName : "+this.languageName);
+        System.out.println("variableDeclaration : "+this.variableDeclaration);
+        System.out.println("loopType : "+this.loopType);
+        System.out.println("conditionalStatement : "+this.conditionalStatement);
+        System.out.println("functionDefinition : "+this.functionDefinition);
+        System.out.println("classDefinition : "+this.classDefinition);
+        System.out.println("objectCreation : "+this.objectCreation);
+        System.out.println("inheritanceSyntax : "+this.inheritanceSyntax);
+        System.out.println("interfaceSyntax : "+this.interfaceSyntax);
+        System.out.println("supportsOOP : "+this.supportsOOP);
+        System.out.println("supportsFunctionalProgramming : "+this.supportsFunctionalProgramming);
+        System.out.println("supportsMultithreading : "+this.supportsMultithreading);
+        System.out.println("exceptionHandling : "+this.exceptionHandling);
+        System.out.println("packageDeclaration : "+this.packageDeclaration);
+        System.out.println("importStatement : "+this.importStatement);
+        System.out.println("version : "+this.version);
+        System.out.println("compilerName : "+this.compilerName);
+        System.out.println("creatorName : "+this.creatorName);
+        System.out.println("syntaxStatus : "+this.syntaxStatus);
     }
 }

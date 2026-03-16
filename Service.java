@@ -2,47 +2,77 @@ class Service {
 
     int serviceId;
     String serviceName;
-    String serviceCategory;
-    int durationMinutes;
+    String serviceType;
     double price;
+    int durationMinutes;
     String stylistName;
-    String equipmentUsed;
     boolean appointmentRequired;
     boolean homeServiceAvailable;
     boolean premiumService;
-    boolean unisexService;
-    String serviceDescription;
-    String hairTypeSuitable;
-    String skinTypeSuitable;
-    int popularityRank;
-    int totalCustomersPerDay;
-    String serviceTiming;
-    String serviceRoom;
-    String serviceManager;
+    String toolsUsed;
+    String productBrand;
+    int experienceYears;
+    String genderCategory;
+    String serviceCategory;
+    int dailyBookings;
+    int rating;
+    String serviceLocation;
+    String serviceTime;
+    String customerType;
     String serviceStatus;
+
+    public Service(int serviceId,String serviceName,String serviceType,
+    double price,int durationMinutes,String stylistName,
+    boolean appointmentRequired,boolean homeServiceAvailable,
+    boolean premiumService,String toolsUsed,String productBrand,
+    int experienceYears,String genderCategory,String serviceCategory,
+    int dailyBookings,int rating,String serviceLocation,
+    String serviceTime,String customerType,String serviceStatus){
+
+        this.serviceId=serviceId;
+        this.serviceName=serviceName;
+        this.serviceType=serviceType;
+        this.price=price;
+        this.durationMinutes=durationMinutes;
+        this.stylistName=stylistName;
+        this.appointmentRequired=appointmentRequired;
+        this.homeServiceAvailable=homeServiceAvailable;
+        this.premiumService=premiumService;
+        this.toolsUsed=toolsUsed;
+        this.productBrand=productBrand;
+        this.experienceYears=experienceYears;
+        this.genderCategory=genderCategory;
+        this.serviceCategory=serviceCategory;
+        this.dailyBookings=dailyBookings;
+        this.rating=rating;
+        this.serviceLocation=serviceLocation;
+        this.serviceTime=serviceTime;
+        this.customerType=customerType;
+        this.serviceStatus=serviceStatus;
+    }
 
     public void getServiceDetails(){
 
-        System.out.println("-------");
-        System.out.println("The Service details : ");
-        System.out.println("The serviceName : "+this.serviceName);
-        System.out.println("The serviceCategory : "+this.serviceCategory);
-        System.out.println("The durationMinutes : "+this.durationMinutes);
-        System.out.println("The price : "+this.price);
-        System.out.println("The stylistName : "+this.stylistName);
-        System.out.println("The equipmentUsed : "+this.equipmentUsed);
-        System.out.println("The appointmentRequired : "+this.appointmentRequired);
-        System.out.println("The homeServiceAvailable : "+this.homeServiceAvailable);
-        System.out.println("The premiumService : "+this.premiumService);
-        System.out.println("The unisexService : "+this.unisexService);
-        System.out.println("The serviceDescription : "+this.serviceDescription);
-        System.out.println("The hairTypeSuitable : "+this.hairTypeSuitable);
-        System.out.println("The skinTypeSuitable : "+this.skinTypeSuitable);
-        System.out.println("The popularityRank : "+this.popularityRank);
-        System.out.println("The totalCustomersPerDay : "+this.totalCustomersPerDay);
-        System.out.println("The serviceTiming : "+this.serviceTiming);
-        System.out.println("The serviceRoom : "+this.serviceRoom);
-        System.out.println("The serviceManager : "+this.serviceManager);
-        System.out.println("The serviceStatus : "+this.serviceStatus);
+        System.out.println("------ Service Details ------");
+        System.out.println("serviceId : "+this.serviceId);
+        System.out.println("serviceName : "+this.serviceName);
+        System.out.println("serviceType : "+this.serviceType);
+        System.out.println("price : "+this.price);
+        System.out.println("durationMinutes : "+this.durationMinutes);
+        System.out.println("stylistName : "+this.stylistName);
+        System.out.println("appointmentRequired : "+this.appointmentRequired);
+        System.out.println("homeServiceAvailable : "+this.homeServiceAvailable);
+        System.out.println("premiumService : "+this.premiumService);
+        System.out.println("toolsUsed : "+this.toolsUsed);
+        System.out.println("productBrand : "+this.productBrand);
+        System.out.println("experienceYears : "+this.experienceYears);
+        System.out.println("genderCategory : "+this.genderCategory);
+        System.out.println("serviceCategory : "+this.serviceCategory);
+        System.out.println("dailyBookings : "+this.dailyBookings);
+        System.out.println("rating : "+this.rating);
+        System.out.println("serviceLocation : "+this.serviceLocation);
+        System.out.println("serviceTime : "+this.serviceTime);
+        System.out.println("customerType : "+this.customerType);
+        System.out.println("serviceStatus : "+this.serviceStatus);
     }
 }

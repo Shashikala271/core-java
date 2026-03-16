@@ -3,46 +3,76 @@ class Coffee {
     int coffeeId;
     String coffeeName;
     String coffeeType;
-    String beanType;
-    String originCountry;
-    String roastingLevel;
-    String flavor;
-    String servingStyle;
-    boolean hotCoffee;
-    boolean coldCoffee;
-    boolean milkAdded;
-    boolean sugarAdded;
+    String size;
     double price;
+    String beanType;
+    String roastLevel;
+    boolean milkIncluded;
+    boolean sugarIncluded;
+    boolean iced;
+    String originCountry;
+    String flavorNotes;
     int caffeineLevel;
+    String servedTemperature;
+    String cupType;
     int calories;
-    String cupSize;
-    String brandName;
-    int popularityRank;
     String preparationMethod;
+    String topping;
+    String brand;
     String coffeeStatus;
+
+    public Coffee(int coffeeId,String coffeeName,String coffeeType,
+    String size,double price,String beanType,String roastLevel,
+    boolean milkIncluded,boolean sugarIncluded,boolean iced,
+    String originCountry,String flavorNotes,int caffeineLevel,
+    String servedTemperature,String cupType,int calories,
+    String preparationMethod,String topping,String brand,
+    String coffeeStatus){
+
+        this.coffeeId=coffeeId;
+        this.coffeeName=coffeeName;
+        this.coffeeType=coffeeType;
+        this.size=size;
+        this.price=price;
+        this.beanType=beanType;
+        this.roastLevel=roastLevel;
+        this.milkIncluded=milkIncluded;
+        this.sugarIncluded=sugarIncluded;
+        this.iced=iced;
+        this.originCountry=originCountry;
+        this.flavorNotes=flavorNotes;
+        this.caffeineLevel=caffeineLevel;
+        this.servedTemperature=servedTemperature;
+        this.cupType=cupType;
+        this.calories=calories;
+        this.preparationMethod=preparationMethod;
+        this.topping=topping;
+        this.brand=brand;
+        this.coffeeStatus=coffeeStatus;
+    }
 
     public void getCoffeeDetails(){
 
-        System.out.println("-------");
-        System.out.println("The Coffee details : ");
-        System.out.println("The coffeeName : "+this.coffeeName);
-        System.out.println("The coffeeType : "+this.coffeeType);
-        System.out.println("The beanType : "+this.beanType);
-        System.out.println("The originCountry : "+this.originCountry);
-        System.out.println("The roastingLevel : "+this.roastingLevel);
-        System.out.println("The flavor : "+this.flavor);
-        System.out.println("The servingStyle : "+this.servingStyle);
-        System.out.println("The hotCoffee : "+this.hotCoffee);
-        System.out.println("The coldCoffee : "+this.coldCoffee);
-        System.out.println("The milkAdded : "+this.milkAdded);
-        System.out.println("The sugarAdded : "+this.sugarAdded);
-        System.out.println("The price : "+this.price);
-        System.out.println("The caffeineLevel : "+this.caffeineLevel);
-        System.out.println("The calories : "+this.calories);
-        System.out.println("The cupSize : "+this.cupSize);
-        System.out.println("The brandName : "+this.brandName);
-        System.out.println("The popularityRank : "+this.popularityRank);
-        System.out.println("The preparationMethod : "+this.preparationMethod);
-        System.out.println("The coffeeStatus : "+this.coffeeStatus);
+        System.out.println("------ Coffee Details ------");
+        System.out.println("coffeeId : "+this.coffeeId);
+        System.out.println("coffeeName : "+this.coffeeName);
+        System.out.println("coffeeType : "+this.coffeeType);
+        System.out.println("size : "+this.size);
+        System.out.println("price : "+this.price);
+        System.out.println("beanType : "+this.beanType);
+        System.out.println("roastLevel : "+this.roastLevel);
+        System.out.println("milkIncluded : "+this.milkIncluded);
+        System.out.println("sugarIncluded : "+this.sugarIncluded);
+        System.out.println("iced : "+this.iced);
+        System.out.println("originCountry : "+this.originCountry);
+        System.out.println("flavorNotes : "+this.flavorNotes);
+        System.out.println("caffeineLevel : "+this.caffeineLevel);
+        System.out.println("servedTemperature : "+this.servedTemperature);
+        System.out.println("cupType : "+this.cupType);
+        System.out.println("calories : "+this.calories);
+        System.out.println("preparationMethod : "+this.preparationMethod);
+        System.out.println("topping : "+this.topping);
+        System.out.println("brand : "+this.brand);
+        System.out.println("coffeeStatus : "+this.coffeeStatus);
     }
 }

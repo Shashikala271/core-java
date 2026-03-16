@@ -9,42 +9,75 @@ class Wonderla {
     int totalRides;
     int totalPools;
     int dailyVisitors;
+    int staffCount;
     String openingTime;
     String closingTime;
-    boolean hasWaterRides;
+    boolean hasWaterPark;
     boolean hasDryRides;
     boolean hasFoodCourt;
-    boolean hasLockerFacility;
-    String parkManager;
+    boolean hasParking;
+    String ownerName;
     int establishedYear;
     String contactNumber;
-    double ticketPrice;
     double annualRevenue;
-	LazyPool pool;
+
+    LazyPool lazyPool;
+
+    public Wonderla(int parkId,String parkName,String location,String city,
+    String state,String country,int totalRides,int totalPools,int dailyVisitors,
+    int staffCount,String openingTime,String closingTime,boolean hasWaterPark,
+    boolean hasDryRides,boolean hasFoodCourt,boolean hasParking,String ownerName,
+    int establishedYear,String contactNumber,double annualRevenue,
+    LazyPool lazyPool){
+
+        this.parkId=parkId;
+        this.parkName=parkName;
+        this.location=location;
+        this.city=city;
+        this.state=state;
+        this.country=country;
+        this.totalRides=totalRides;
+        this.totalPools=totalPools;
+        this.dailyVisitors=dailyVisitors;
+        this.staffCount=staffCount;
+        this.openingTime=openingTime;
+        this.closingTime=closingTime;
+        this.hasWaterPark=hasWaterPark;
+        this.hasDryRides=hasDryRides;
+        this.hasFoodCourt=hasFoodCourt;
+        this.hasParking=hasParking;
+        this.ownerName=ownerName;
+        this.establishedYear=establishedYear;
+        this.contactNumber=contactNumber;
+        this.annualRevenue=annualRevenue;
+        this.lazyPool=lazyPool;
+    }
 
     public void getWonderlaDetails(){
 
-        System.out.println("-------");
-        System.out.println("The Wonderla details : ");
-        System.out.println("The parkName : "+this.parkName);
-        System.out.println("The location : "+this.location);
-        System.out.println("The city : "+this.city);
-        System.out.println("The state : "+this.state);
-        System.out.println("The country : "+this.country);
-        System.out.println("The totalRides : "+this.totalRides);
-        System.out.println("The totalPools : "+this.totalPools);
-        System.out.println("The dailyVisitors : "+this.dailyVisitors);
-        System.out.println("The openingTime : "+this.openingTime);
-        System.out.println("The closingTime : "+this.closingTime);
-        System.out.println("The hasWaterRides : "+this.hasWaterRides);
-        System.out.println("The hasDryRides : "+this.hasDryRides);
-        System.out.println("The hasFoodCourt : "+this.hasFoodCourt);
-        System.out.println("The hasLockerFacility : "+this.hasLockerFacility);
-        System.out.println("The parkManager : "+this.parkManager);
-        System.out.println("The establishedYear : "+this.establishedYear);
-        System.out.println("The contactNumber : "+this.contactNumber);
-        System.out.println("The ticketPrice : "+this.ticketPrice);
-        System.out.println("The annualRevenue : "+this.annualRevenue);
-		pool.getLazyPoolDetails();
+        System.out.println("------");
+        System.out.println("Wonderla Details");
+        System.out.println("parkId : "+this.parkId);
+        System.out.println("parkName : "+this.parkName);
+        System.out.println("location : "+this.location);
+        System.out.println("city : "+this.city);
+        System.out.println("state : "+this.state);
+        System.out.println("country : "+this.country);
+        System.out.println("totalRides : "+this.totalRides);
+        System.out.println("totalPools : "+this.totalPools);
+        System.out.println("dailyVisitors : "+this.dailyVisitors);
+        System.out.println("staffCount : "+this.staffCount);
+        System.out.println("openingTime : "+this.openingTime);
+        System.out.println("closingTime : "+this.closingTime);
+        System.out.println("hasWaterPark : "+this.hasWaterPark);
+        System.out.println("hasDryRides : "+this.hasDryRides);
+        System.out.println("hasFoodCourt : "+this.hasFoodCourt);
+        System.out.println("hasParking : "+this.hasParking);
+        System.out.println("ownerName : "+this.ownerName);
+        System.out.println("establishedYear : "+this.establishedYear);
+        System.out.println("contactNumber : "+this.contactNumber);
+        System.out.println("annualRevenue : "+this.annualRevenue);
+
+        lazyPool.getLazyPoolDetails();
     }
 }

@@ -4,45 +4,74 @@ class Article {
     String articleTitle;
     String authorName;
     String category;
-    String publicationDate;
-    int pageNumber;
-    int wordCount;
+    String publishDate;
     String language;
-    String location;
-    String newspaperName;
-    boolean isFeatured;
+    int wordCount;
+    int pageNumber;
+    boolean isBreakingNews;
     boolean isEditorial;
     boolean hasImages;
-    String mainTopic;
+    String editorName;
+    String location;
+    String newsAgency;
+    int views;
+    int shares;
+    String headline;
     String summary;
-    String reporterName;
-    String section;
-    int readingTime;
-    int popularityRank;
+    String tags;
     String articleStatus;
+
+    public Article(int articleId,String articleTitle,String authorName,
+    String category,String publishDate,String language,
+    int wordCount,int pageNumber,boolean isBreakingNews,
+    boolean isEditorial,boolean hasImages,String editorName,
+    String location,String newsAgency,int views,int shares,
+    String headline,String summary,String tags,String articleStatus){
+
+        this.articleId=articleId;
+        this.articleTitle=articleTitle;
+        this.authorName=authorName;
+        this.category=category;
+        this.publishDate=publishDate;
+        this.language=language;
+        this.wordCount=wordCount;
+        this.pageNumber=pageNumber;
+        this.isBreakingNews=isBreakingNews;
+        this.isEditorial=isEditorial;
+        this.hasImages=hasImages;
+        this.editorName=editorName;
+        this.location=location;
+        this.newsAgency=newsAgency;
+        this.views=views;
+        this.shares=shares;
+        this.headline=headline;
+        this.summary=summary;
+        this.tags=tags;
+        this.articleStatus=articleStatus;
+    }
 
     public void getArticleDetails(){
 
-        System.out.println("-------");
-        System.out.println("The Article details : ");
-        System.out.println("The articleTitle : "+this.articleTitle);
-        System.out.println("The authorName : "+this.authorName);
-        System.out.println("The category : "+this.category);
-        System.out.println("The publicationDate : "+this.publicationDate);
-        System.out.println("The pageNumber : "+this.pageNumber);
-        System.out.println("The wordCount : "+this.wordCount);
-        System.out.println("The language : "+this.language);
-        System.out.println("The location : "+this.location);
-        System.out.println("The newspaperName : "+this.newspaperName);
-        System.out.println("The isFeatured : "+this.isFeatured);
-        System.out.println("The isEditorial : "+this.isEditorial);
-        System.out.println("The hasImages : "+this.hasImages);
-        System.out.println("The mainTopic : "+this.mainTopic);
-        System.out.println("The summary : "+this.summary);
-        System.out.println("The reporterName : "+this.reporterName);
-        System.out.println("The section : "+this.section);
-        System.out.println("The readingTime : "+this.readingTime);
-        System.out.println("The popularityRank : "+this.popularityRank);
-        System.out.println("The articleStatus : "+this.articleStatus);
+        System.out.println("------ Article Details ------");
+        System.out.println("articleId : "+this.articleId);
+        System.out.println("articleTitle : "+this.articleTitle);
+        System.out.println("authorName : "+this.authorName);
+        System.out.println("category : "+this.category);
+        System.out.println("publishDate : "+this.publishDate);
+        System.out.println("language : "+this.language);
+        System.out.println("wordCount : "+this.wordCount);
+        System.out.println("pageNumber : "+this.pageNumber);
+        System.out.println("isBreakingNews : "+this.isBreakingNews);
+        System.out.println("isEditorial : "+this.isEditorial);
+        System.out.println("hasImages : "+this.hasImages);
+        System.out.println("editorName : "+this.editorName);
+        System.out.println("location : "+this.location);
+        System.out.println("newsAgency : "+this.newsAgency);
+        System.out.println("views : "+this.views);
+        System.out.println("shares : "+this.shares);
+        System.out.println("headline : "+this.headline);
+        System.out.println("summary : "+this.summary);
+        System.out.println("tags : "+this.tags);
+        System.out.println("articleStatus : "+this.articleStatus);
     }
 }

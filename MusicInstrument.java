@@ -3,48 +3,75 @@ class MusicInstrument {
     int instrumentId;
     String instrumentName;
     String instrumentType;
-    String material;
-    String originCountry;
     String brandName;
+    String material;
     double price;
     double weight;
     String color;
-    String soundRange;
+    String originCountry;
+    int manufacturingYear;
     boolean isElectric;
     boolean isAcoustic;
-    boolean isPortable;
+    boolean hasAmplifier;
+    String soundRange;
     String tuningType;
-    String manufacturer;
     int warrantyYears;
-    String releaseYear;
-    boolean isAvailable;
-    int stockQuantity;
-    String instrumentCategory;
-	Rhythms rhythm;
+    String usageType;
+    String maintenanceLevel;
+    int popularityRank;
+    String status;
 
-    public void getMusicInstrumentDetails(){
+    public MusicInstrument(int instrumentId,String instrumentName,String instrumentType,
+    String brandName,String material,double price,double weight,String color,
+    String originCountry,int manufacturingYear,boolean isElectric,boolean isAcoustic,
+    boolean hasAmplifier,String soundRange,String tuningType,int warrantyYears,
+    String usageType,String maintenanceLevel,int popularityRank,String status){
 
-        System.out.println("-------");
-        System.out.println("The Music Instrument details : ");
-        System.out.println("The instrumentName : "+this.instrumentName);
-        System.out.println("The instrumentType : "+this.instrumentType);
-        System.out.println("The material : "+this.material);
-        System.out.println("The originCountry : "+this.originCountry);
-        System.out.println("The brandName : "+this.brandName);
-        System.out.println("The price : "+this.price);
-        System.out.println("The weight : "+this.weight);
-        System.out.println("The color : "+this.color);
-        System.out.println("The soundRange : "+this.soundRange);
-        System.out.println("The isElectric : "+this.isElectric);
-        System.out.println("The isAcoustic : "+this.isAcoustic);
-        System.out.println("The isPortable : "+this.isPortable);
-        System.out.println("The tuningType : "+this.tuningType);
-        System.out.println("The manufacturer : "+this.manufacturer);
-        System.out.println("The warrantyYears : "+this.warrantyYears);
-        System.out.println("The releaseYear : "+this.releaseYear);
-        System.out.println("The isAvailable : "+this.isAvailable);
-        System.out.println("The stockQuantity : "+this.stockQuantity);
-        System.out.println("The instrumentCategory : "+this.instrumentCategory);
-		rhythm.getRhythmsDetails();
+        this.instrumentId=instrumentId;
+        this.instrumentName=instrumentName;
+        this.instrumentType=instrumentType;
+        this.brandName=brandName;
+        this.material=material;
+        this.price=price;
+        this.weight=weight;
+        this.color=color;
+        this.originCountry=originCountry;
+        this.manufacturingYear=manufacturingYear;
+        this.isElectric=isElectric;
+        this.isAcoustic=isAcoustic;
+        this.hasAmplifier=hasAmplifier;
+        this.soundRange=soundRange;
+        this.tuningType=tuningType;
+        this.warrantyYears=warrantyYears;
+        this.usageType=usageType;
+        this.maintenanceLevel=maintenanceLevel;
+        this.popularityRank=popularityRank;
+        this.status=status;
+    }
+
+    public void getInstrumentDetails(){
+
+        System.out.println("------");
+        System.out.println("Music Instrument Details");
+        System.out.println("instrumentId : "+this.instrumentId);
+        System.out.println("instrumentName : "+this.instrumentName);
+        System.out.println("instrumentType : "+this.instrumentType);
+        System.out.println("brandName : "+this.brandName);
+        System.out.println("material : "+this.material);
+        System.out.println("price : "+this.price);
+        System.out.println("weight : "+this.weight);
+        System.out.println("color : "+this.color);
+        System.out.println("originCountry : "+this.originCountry);
+        System.out.println("manufacturingYear : "+this.manufacturingYear);
+        System.out.println("isElectric : "+this.isElectric);
+        System.out.println("isAcoustic : "+this.isAcoustic);
+        System.out.println("hasAmplifier : "+this.hasAmplifier);
+        System.out.println("soundRange : "+this.soundRange);
+        System.out.println("tuningType : "+this.tuningType);
+        System.out.println("warrantyYears : "+this.warrantyYears);
+        System.out.println("usageType : "+this.usageType);
+        System.out.println("maintenanceLevel : "+this.maintenanceLevel);
+        System.out.println("popularityRank : "+this.popularityRank);
+        System.out.println("status : "+this.status);
     }
 }

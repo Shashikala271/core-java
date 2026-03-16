@@ -2,49 +2,83 @@ class PeriodicTable {
 
     int tableId;
     String tableName;
-    int totalElements;
-    int totalPeriods;
-    int totalGroups;
-    String discoveredBy;
+    String scientistName;
     int discoveryYear;
+    int totalElements;
+    int totalGroups;
+    int totalPeriods;
     String classificationType;
-    boolean hasMetals;
-    boolean hasNonMetals;
-    boolean hasMetalloids;
-    String firstElement;
-    String lastElement;
-    String mostReactiveElement;
-    String rareElement;
-    String commonElement;
-    String scientificUse;
-    String tableVersion;
-    String tableDesigner;
+    String organization;
+    String country;
+    boolean includesMetals;
+    boolean includesNonMetals;
+    boolean includesMetalloids;
+    boolean includesRadioactiveElements;
     String referenceBook;
-	Element element;
+    String website;
+    int totalScientistsWorked;
+    String updatedYear;
+    double researchFunding;
+    String status;
+
+    Element element;
+
+    public PeriodicTable(int tableId,String tableName,String scientistName,
+    int discoveryYear,int totalElements,int totalGroups,int totalPeriods,
+    String classificationType,String organization,String country,
+    boolean includesMetals,boolean includesNonMetals,boolean includesMetalloids,
+    boolean includesRadioactiveElements,String referenceBook,String website,
+    int totalScientistsWorked,String updatedYear,double researchFunding,
+    String status,Element element){
+
+        this.tableId=tableId;
+        this.tableName=tableName;
+        this.scientistName=scientistName;
+        this.discoveryYear=discoveryYear;
+        this.totalElements=totalElements;
+        this.totalGroups=totalGroups;
+        this.totalPeriods=totalPeriods;
+        this.classificationType=classificationType;
+        this.organization=organization;
+        this.country=country;
+        this.includesMetals=includesMetals;
+        this.includesNonMetals=includesNonMetals;
+        this.includesMetalloids=includesMetalloids;
+        this.includesRadioactiveElements=includesRadioactiveElements;
+        this.referenceBook=referenceBook;
+        this.website=website;
+        this.totalScientistsWorked=totalScientistsWorked;
+        this.updatedYear=updatedYear;
+        this.researchFunding=researchFunding;
+        this.status=status;
+        this.element=element;
+    }
 
     public void getPeriodicTableDetails(){
 
-        System.out.println("-------");
-        System.out.println("The Periodic Table details : ");
-        System.out.println("The tableName : "+this.tableName);
-        System.out.println("The totalElements : "+this.totalElements);
-        System.out.println("The totalPeriods : "+this.totalPeriods);
-        System.out.println("The totalGroups : "+this.totalGroups);
-        System.out.println("The discoveredBy : "+this.discoveredBy);
-        System.out.println("The discoveryYear : "+this.discoveryYear);
-        System.out.println("The classificationType : "+this.classificationType);
-        System.out.println("The hasMetals : "+this.hasMetals);
-        System.out.println("The hasNonMetals : "+this.hasNonMetals);
-        System.out.println("The hasMetalloids : "+this.hasMetalloids);
-        System.out.println("The firstElement : "+this.firstElement);
-        System.out.println("The lastElement : "+this.lastElement);
-        System.out.println("The mostReactiveElement : "+this.mostReactiveElement);
-        System.out.println("The rareElement : "+this.rareElement);
-        System.out.println("The commonElement : "+this.commonElement);
-        System.out.println("The scientificUse : "+this.scientificUse);
-        System.out.println("The tableVersion : "+this.tableVersion);
-        System.out.println("The tableDesigner : "+this.tableDesigner);
-        System.out.println("The referenceBook : "+this.referenceBook);
-		element.getElementDetails();
+        System.out.println("------");
+        System.out.println("Periodic Table Details");
+        System.out.println("tableId : "+this.tableId);
+        System.out.println("tableName : "+this.tableName);
+        System.out.println("scientistName : "+this.scientistName);
+        System.out.println("discoveryYear : "+this.discoveryYear);
+        System.out.println("totalElements : "+this.totalElements);
+        System.out.println("totalGroups : "+this.totalGroups);
+        System.out.println("totalPeriods : "+this.totalPeriods);
+        System.out.println("classificationType : "+this.classificationType);
+        System.out.println("organization : "+this.organization);
+        System.out.println("country : "+this.country);
+        System.out.println("includesMetals : "+this.includesMetals);
+        System.out.println("includesNonMetals : "+this.includesNonMetals);
+        System.out.println("includesMetalloids : "+this.includesMetalloids);
+        System.out.println("includesRadioactiveElements : "+this.includesRadioactiveElements);
+        System.out.println("referenceBook : "+this.referenceBook);
+        System.out.println("website : "+this.website);
+        System.out.println("totalScientistsWorked : "+this.totalScientistsWorked);
+        System.out.println("updatedYear : "+this.updatedYear);
+        System.out.println("researchFunding : "+this.researchFunding);
+        System.out.println("status : "+this.status);
+
+        element.getElementDetails();
     }
 }

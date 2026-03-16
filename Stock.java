@@ -3,46 +3,76 @@ class Stock {
     int stockId;
     String stockName;
     String companyName;
-    String stockSymbol;
-    String stockExchange;
+    String sector;
     double currentPrice;
-    double openingPrice;
-    double closingPrice;
+    double openPrice;
+    double closePrice;
     double dayHigh;
     double dayLow;
     long marketCap;
-    String sector;
-    String industry;
-    double dividendYield;
-    double peRatio;
+    int volume;
     boolean isBlueChip;
-    boolean isActive;
-    int totalShares;
-    String listingDate;
+    boolean isDividendPaying;
+    boolean isHighRisk;
+    String exchangeName;
+    String stockSymbol;
+    int listedYear;
+    String headquarters;
+    String ceoName;
     String stockStatus;
+
+    public Stock(int stockId,String stockName,String companyName,String sector,
+    double currentPrice,double openPrice,double closePrice,double dayHigh,
+    double dayLow,long marketCap,int volume,boolean isBlueChip,
+    boolean isDividendPaying,boolean isHighRisk,String exchangeName,
+    String stockSymbol,int listedYear,String headquarters,
+    String ceoName,String stockStatus){
+
+        this.stockId=stockId;
+        this.stockName=stockName;
+        this.companyName=companyName;
+        this.sector=sector;
+        this.currentPrice=currentPrice;
+        this.openPrice=openPrice;
+        this.closePrice=closePrice;
+        this.dayHigh=dayHigh;
+        this.dayLow=dayLow;
+        this.marketCap=marketCap;
+        this.volume=volume;
+        this.isBlueChip=isBlueChip;
+        this.isDividendPaying=isDividendPaying;
+        this.isHighRisk=isHighRisk;
+        this.exchangeName=exchangeName;
+        this.stockSymbol=stockSymbol;
+        this.listedYear=listedYear;
+        this.headquarters=headquarters;
+        this.ceoName=ceoName;
+        this.stockStatus=stockStatus;
+    }
 
     public void getStockDetails(){
 
-        System.out.println("-------");
-        System.out.println("The Stock details : ");
-        System.out.println("The stockName : "+this.stockName);
-        System.out.println("The companyName : "+this.companyName);
-        System.out.println("The stockSymbol : "+this.stockSymbol);
-        System.out.println("The stockExchange : "+this.stockExchange);
-        System.out.println("The currentPrice : "+this.currentPrice);
-        System.out.println("The openingPrice : "+this.openingPrice);
-        System.out.println("The closingPrice : "+this.closingPrice);
-        System.out.println("The dayHigh : "+this.dayHigh);
-        System.out.println("The dayLow : "+this.dayLow);
-        System.out.println("The marketCap : "+this.marketCap);
-        System.out.println("The sector : "+this.sector);
-        System.out.println("The industry : "+this.industry);
-        System.out.println("The dividendYield : "+this.dividendYield);
-        System.out.println("The peRatio : "+this.peRatio);
-        System.out.println("The isBlueChip : "+this.isBlueChip);
-        System.out.println("The isActive : "+this.isActive);
-        System.out.println("The totalShares : "+this.totalShares);
-        System.out.println("The listingDate : "+this.listingDate);
-        System.out.println("The stockStatus : "+this.stockStatus);
+        System.out.println("------");
+        System.out.println("Stock Details");
+        System.out.println("stockId : "+this.stockId);
+        System.out.println("stockName : "+this.stockName);
+        System.out.println("companyName : "+this.companyName);
+        System.out.println("sector : "+this.sector);
+        System.out.println("currentPrice : "+this.currentPrice);
+        System.out.println("openPrice : "+this.openPrice);
+        System.out.println("closePrice : "+this.closePrice);
+        System.out.println("dayHigh : "+this.dayHigh);
+        System.out.println("dayLow : "+this.dayLow);
+        System.out.println("marketCap : "+this.marketCap);
+        System.out.println("volume : "+this.volume);
+        System.out.println("isBlueChip : "+this.isBlueChip);
+        System.out.println("isDividendPaying : "+this.isDividendPaying);
+        System.out.println("isHighRisk : "+this.isHighRisk);
+        System.out.println("exchangeName : "+this.exchangeName);
+        System.out.println("stockSymbol : "+this.stockSymbol);
+        System.out.println("listedYear : "+this.listedYear);
+        System.out.println("headquarters : "+this.headquarters);
+        System.out.println("ceoName : "+this.ceoName);
+        System.out.println("stockStatus : "+this.stockStatus);
     }
 }

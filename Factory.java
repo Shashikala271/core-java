@@ -6,45 +6,78 @@ class Factory {
     String city;
     String state;
     String country;
-    int totalEmployees;
+    int totalBuildings;
     int totalMachines;
-    String factoryType;
-    String productType;
+    int totalEmployees;
+    int productionUnits;
     String openingTime;
     String closingTime;
+    boolean hasWarehouse;
+    boolean hasCanteen;
     boolean hasSafetySystem;
     boolean hasPowerBackup;
-    boolean hasAutomation;
-    String managerName;
+    String ownerName;
     int establishedYear;
     String contactNumber;
-    double dailyProduction;
-    double annualRevenue;
-	Machine machine;
+    double annualProductionValue;
+
+    Machine machine;
+
+    public Factory(int factoryId,String factoryName,String location,String city,
+    String state,String country,int totalBuildings,int totalMachines,int totalEmployees,
+    int productionUnits,String openingTime,String closingTime,boolean hasWarehouse,
+    boolean hasCanteen,boolean hasSafetySystem,boolean hasPowerBackup,
+    String ownerName,int establishedYear,String contactNumber,
+    double annualProductionValue,Machine machine){
+
+        this.factoryId=factoryId;
+        this.factoryName=factoryName;
+        this.location=location;
+        this.city=city;
+        this.state=state;
+        this.country=country;
+        this.totalBuildings=totalBuildings;
+        this.totalMachines=totalMachines;
+        this.totalEmployees=totalEmployees;
+        this.productionUnits=productionUnits;
+        this.openingTime=openingTime;
+        this.closingTime=closingTime;
+        this.hasWarehouse=hasWarehouse;
+        this.hasCanteen=hasCanteen;
+        this.hasSafetySystem=hasSafetySystem;
+        this.hasPowerBackup=hasPowerBackup;
+        this.ownerName=ownerName;
+        this.establishedYear=establishedYear;
+        this.contactNumber=contactNumber;
+        this.annualProductionValue=annualProductionValue;
+        this.machine=machine;
+    }
 
     public void getFactoryDetails(){
 
         System.out.println("-------");
-        System.out.println("The Factory details : ");
-        System.out.println("The factoryName : "+this.factoryName);
-        System.out.println("The location : "+this.location);
-        System.out.println("The city : "+this.city);
-        System.out.println("The state : "+this.state);
-        System.out.println("The country : "+this.country);
-        System.out.println("The totalEmployees : "+this.totalEmployees);
-        System.out.println("The totalMachines : "+this.totalMachines);
-        System.out.println("The factoryType : "+this.factoryType);
-        System.out.println("The productType : "+this.productType);
-        System.out.println("The openingTime : "+this.openingTime);
-        System.out.println("The closingTime : "+this.closingTime);
-        System.out.println("The hasSafetySystem : "+this.hasSafetySystem);
-        System.out.println("The hasPowerBackup : "+this.hasPowerBackup);
-        System.out.println("The hasAutomation : "+this.hasAutomation);
-        System.out.println("The managerName : "+this.managerName);
-        System.out.println("The establishedYear : "+this.establishedYear);
-        System.out.println("The contactNumber : "+this.contactNumber);
-        System.out.println("The dailyProduction : "+this.dailyProduction);
-        System.out.println("The annualRevenue : "+this.annualRevenue);
-		machine.getMachineDetails();
+        System.out.println("Factory Details:");
+        System.out.println("factoryId : "+this.factoryId);
+        System.out.println("factoryName : "+this.factoryName);
+        System.out.println("location : "+this.location);
+        System.out.println("city : "+this.city);
+        System.out.println("state : "+this.state);
+        System.out.println("country : "+this.country);
+        System.out.println("totalBuildings : "+this.totalBuildings);
+        System.out.println("totalMachines : "+this.totalMachines);
+        System.out.println("totalEmployees : "+this.totalEmployees);
+        System.out.println("productionUnits : "+this.productionUnits);
+        System.out.println("openingTime : "+this.openingTime);
+        System.out.println("closingTime : "+this.closingTime);
+        System.out.println("hasWarehouse : "+this.hasWarehouse);
+        System.out.println("hasCanteen : "+this.hasCanteen);
+        System.out.println("hasSafetySystem : "+this.hasSafetySystem);
+        System.out.println("hasPowerBackup : "+this.hasPowerBackup);
+        System.out.println("ownerName : "+this.ownerName);
+        System.out.println("establishedYear : "+this.establishedYear);
+        System.out.println("contactNumber : "+this.contactNumber);
+        System.out.println("annualProductionValue : "+this.annualProductionValue);
+
+        machine.getMachineDetails();
     }
 }

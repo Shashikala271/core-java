@@ -1,50 +1,85 @@
 class ProductionHouse {
 
-    int productionHouseId;
-    String productionHouseName;
+    int productionId;
+    String productionName;
     String founderName;
-    int establishedYear;
     String headquarters;
     String country;
+    int establishedYear;
     int totalEmployees;
     int totalMoviesProduced;
-    String ceoName;
-    String famousMovie;
-    String industryType;
     double annualRevenue;
-    String contactNumber;
-    String email;
-    boolean hasGlobalDistribution;
-    boolean hasOTTPartnership;
+    String ceoName;
+    boolean producesWebSeries;
+    boolean producesTVShows;
+    boolean producesAdvertisements;
+    boolean hasInternationalProjects;
     String website;
-    int totalAwards;
-    String mainStudioLocation;
-    String companyStatus;
-	Movie movie;
+    String contactEmail;
+    int numberOfStudios;
+    String distributionPartner;
+    int awardsWon;
+    String productionStatus;
+
+    Movie movie;
+
+    public ProductionHouse(int productionId,String productionName,
+    String founderName,String headquarters,String country,
+    int establishedYear,int totalEmployees,int totalMoviesProduced,
+    double annualRevenue,String ceoName,boolean producesWebSeries,
+    boolean producesTVShows,boolean producesAdvertisements,
+    boolean hasInternationalProjects,String website,String contactEmail,
+    int numberOfStudios,String distributionPartner,int awardsWon,
+    String productionStatus,Movie movie){
+
+        this.productionId=productionId;
+        this.productionName=productionName;
+        this.founderName=founderName;
+        this.headquarters=headquarters;
+        this.country=country;
+        this.establishedYear=establishedYear;
+        this.totalEmployees=totalEmployees;
+        this.totalMoviesProduced=totalMoviesProduced;
+        this.annualRevenue=annualRevenue;
+        this.ceoName=ceoName;
+        this.producesWebSeries=producesWebSeries;
+        this.producesTVShows=producesTVShows;
+        this.producesAdvertisements=producesAdvertisements;
+        this.hasInternationalProjects=hasInternationalProjects;
+        this.website=website;
+        this.contactEmail=contactEmail;
+        this.numberOfStudios=numberOfStudios;
+        this.distributionPartner=distributionPartner;
+        this.awardsWon=awardsWon;
+        this.productionStatus=productionStatus;
+        this.movie=movie;
+    }
 
     public void getProductionHouseDetails(){
 
-        System.out.println("-------");
-        System.out.println("The Production House details : ");
-        System.out.println("The productionHouseName : "+this.productionHouseName);
-        System.out.println("The founderName : "+this.founderName);
-        System.out.println("The establishedYear : "+this.establishedYear);
-        System.out.println("The headquarters : "+this.headquarters);
-        System.out.println("The country : "+this.country);
-        System.out.println("The totalEmployees : "+this.totalEmployees);
-        System.out.println("The totalMoviesProduced : "+this.totalMoviesProduced);
-        System.out.println("The ceoName : "+this.ceoName);
-        System.out.println("The famousMovie : "+this.famousMovie);
-        System.out.println("The industryType : "+this.industryType);
-        System.out.println("The annualRevenue : "+this.annualRevenue);
-        System.out.println("The contactNumber : "+this.contactNumber);
-        System.out.println("The email : "+this.email);
-        System.out.println("The hasGlobalDistribution : "+this.hasGlobalDistribution);
-        System.out.println("The hasOTTPartnership : "+this.hasOTTPartnership);
-        System.out.println("The website : "+this.website);
-        System.out.println("The totalAwards : "+this.totalAwards);
-        System.out.println("The mainStudioLocation : "+this.mainStudioLocation);
-        System.out.println("The companyStatus : "+this.companyStatus);
-		movie.getMovieDetails();
+        System.out.println("------");
+        System.out.println("Production House Details");
+        System.out.println("productionId : "+this.productionId);
+        System.out.println("productionName : "+this.productionName);
+        System.out.println("founderName : "+this.founderName);
+        System.out.println("headquarters : "+this.headquarters);
+        System.out.println("country : "+this.country);
+        System.out.println("establishedYear : "+this.establishedYear);
+        System.out.println("totalEmployees : "+this.totalEmployees);
+        System.out.println("totalMoviesProduced : "+this.totalMoviesProduced);
+        System.out.println("annualRevenue : "+this.annualRevenue);
+        System.out.println("ceoName : "+this.ceoName);
+        System.out.println("producesWebSeries : "+this.producesWebSeries);
+        System.out.println("producesTVShows : "+this.producesTVShows);
+        System.out.println("producesAdvertisements : "+this.producesAdvertisements);
+        System.out.println("hasInternationalProjects : "+this.hasInternationalProjects);
+        System.out.println("website : "+this.website);
+        System.out.println("contactEmail : "+this.contactEmail);
+        System.out.println("numberOfStudios : "+this.numberOfStudios);
+        System.out.println("distributionPartner : "+this.distributionPartner);
+        System.out.println("awardsWon : "+this.awardsWon);
+        System.out.println("productionStatus : "+this.productionStatus);
+
+        movie.getMovieDetails();
     }
 }

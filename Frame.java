@@ -3,46 +3,73 @@ class Frame {
     int frameId;
     String frameName;
     String frameType;
-    String frameMaterial;
-    String frameColor;
-    String brandName;
-    double framePrice;
-    double frameWeight;
-    String frameShape;
-    String frameSize;
-    boolean isFlexible;
-    boolean isLightWeight;
-    boolean isWaterResistant;
-    String lensCompatibility;
-    String manufacturer;
-    String countryOfOrigin;
+    String material;
+    String color;
+    double price;
+    int size;
+    String shape;
+    boolean flexible;
+    boolean lightweight;
+    String brand;
     int warrantyYears;
-    boolean isAvailable;
-    int stockQuantity;
-    String frameCategory;
+    String lensCompatibility;
+    boolean blueLightFilter;
+    String countryOfOrigin;
+    int manufacturingYear;
+    String genderType;
+    String usageType;
+    int rating;
+    String frameStatus;
+
+    public Frame(int frameId,String frameName,String frameType,String material,
+    String color,double price,int size,String shape,boolean flexible,
+    boolean lightweight,String brand,int warrantyYears,String lensCompatibility,
+    boolean blueLightFilter,String countryOfOrigin,int manufacturingYear,
+    String genderType,String usageType,int rating,String frameStatus){
+
+        this.frameId=frameId;
+        this.frameName=frameName;
+        this.frameType=frameType;
+        this.material=material;
+        this.color=color;
+        this.price=price;
+        this.size=size;
+        this.shape=shape;
+        this.flexible=flexible;
+        this.lightweight=lightweight;
+        this.brand=brand;
+        this.warrantyYears=warrantyYears;
+        this.lensCompatibility=lensCompatibility;
+        this.blueLightFilter=blueLightFilter;
+        this.countryOfOrigin=countryOfOrigin;
+        this.manufacturingYear=manufacturingYear;
+        this.genderType=genderType;
+        this.usageType=usageType;
+        this.rating=rating;
+        this.frameStatus=frameStatus;
+    }
 
     public void getFrameDetails(){
 
-        System.out.println("-------");
-        System.out.println("The Frame details : ");
-        System.out.println("The frameName : "+this.frameName);
-        System.out.println("The frameType : "+this.frameType);
-        System.out.println("The frameMaterial : "+this.frameMaterial);
-        System.out.println("The frameColor : "+this.frameColor);
-        System.out.println("The brandName : "+this.brandName);
-        System.out.println("The framePrice : "+this.framePrice);
-        System.out.println("The frameWeight : "+this.frameWeight);
-        System.out.println("The frameShape : "+this.frameShape);
-        System.out.println("The frameSize : "+this.frameSize);
-        System.out.println("The isFlexible : "+this.isFlexible);
-        System.out.println("The isLightWeight : "+this.isLightWeight);
-        System.out.println("The isWaterResistant : "+this.isWaterResistant);
-        System.out.println("The lensCompatibility : "+this.lensCompatibility);
-        System.out.println("The manufacturer : "+this.manufacturer);
-        System.out.println("The countryOfOrigin : "+this.countryOfOrigin);
-        System.out.println("The warrantyYears : "+this.warrantyYears);
-        System.out.println("The isAvailable : "+this.isAvailable);
-        System.out.println("The stockQuantity : "+this.stockQuantity);
-        System.out.println("The frameCategory : "+this.frameCategory);
+        System.out.println("frameId : "+this.frameId);
+        System.out.println("frameName : "+this.frameName);
+        System.out.println("frameType : "+this.frameType);
+        System.out.println("material : "+this.material);
+        System.out.println("color : "+this.color);
+        System.out.println("price : "+this.price);
+        System.out.println("size : "+this.size);
+        System.out.println("shape : "+this.shape);
+        System.out.println("flexible : "+this.flexible);
+        System.out.println("lightweight : "+this.lightweight);
+        System.out.println("brand : "+this.brand);
+        System.out.println("warrantyYears : "+this.warrantyYears);
+        System.out.println("lensCompatibility : "+this.lensCompatibility);
+        System.out.println("blueLightFilter : "+this.blueLightFilter);
+        System.out.println("countryOfOrigin : "+this.countryOfOrigin);
+        System.out.println("manufacturingYear : "+this.manufacturingYear);
+        System.out.println("genderType : "+this.genderType);
+        System.out.println("usageType : "+this.usageType);
+        System.out.println("rating : "+this.rating);
+        System.out.println("frameStatus : "+this.frameStatus);
     }
 }

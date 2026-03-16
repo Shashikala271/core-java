@@ -2,50 +2,80 @@ class Dance {
 
     int danceId;
     String danceName;
-    String danceType;
-    String originCountry;
-    String musicType;
-    int numberOfPerformers;
-    String costumeType;
-    String difficultyLevel;
-    String famousPerformer;
-    int duration;
-    String rhythmStyle;
-    boolean isClassical;
-    boolean isFolk;
-    boolean isPopular;
-    String stageType;
-    String trainingRequired;
+    String country;
+    String category;
+    int totalForms;
+    boolean groupDance;
+    boolean soloDance;
+    boolean competitionType;
+    String danceStyle;
+    String costumeColor;
     int popularityRank;
-    String festivalPerformed;
-    String mainInstrument;
-    String choreographerName;
-	Form form;
+    String trainingInstitute;
+    int practiceHours;
+    boolean internationalPerformance;
+    String danceFestival;
+    String musicGenre;
+    int dancersCount;
+    String choreographyType;
+    String danceLevel;
+    String danceStatus;
+
+    Form form;
+
+    public Dance(int danceId,String danceName,String country,String category,
+    int totalForms,boolean groupDance,boolean soloDance,boolean competitionType,
+    String danceStyle,String costumeColor,int popularityRank,String trainingInstitute,
+    int practiceHours,boolean internationalPerformance,String danceFestival,
+    String musicGenre,int dancersCount,String choreographyType,String danceLevel,
+    String danceStatus,Form form){
+
+        this.danceId=danceId;
+        this.danceName=danceName;
+        this.country=country;
+        this.category=category;
+        this.totalForms=totalForms;
+        this.groupDance=groupDance;
+        this.soloDance=soloDance;
+        this.competitionType=competitionType;
+        this.danceStyle=danceStyle;
+        this.costumeColor=costumeColor;
+        this.popularityRank=popularityRank;
+        this.trainingInstitute=trainingInstitute;
+        this.practiceHours=practiceHours;
+        this.internationalPerformance=internationalPerformance;
+        this.danceFestival=danceFestival;
+        this.musicGenre=musicGenre;
+        this.dancersCount=dancersCount;
+        this.choreographyType=choreographyType;
+        this.danceLevel=danceLevel;
+        this.danceStatus=danceStatus;
+        this.form=form;
+    }
 
     public void getDanceDetails(){
 
-        System.out.println("-------");
-        System.out.println("The Dance details : ");
-        System.out.println("The danceName : "+this.danceName);
-        System.out.println("The danceType : "+this.danceType);
-        System.out.println("The originCountry : "+this.originCountry);
-        System.out.println("The musicType : "+this.musicType);
-        System.out.println("The numberOfPerformers : "+this.numberOfPerformers);
-        System.out.println("The costumeType : "+this.costumeType);
-        System.out.println("The difficultyLevel : "+this.difficultyLevel);
-        System.out.println("The famousPerformer : "+this.famousPerformer);
-        System.out.println("The duration : "+this.duration);
-        System.out.println("The rhythmStyle : "+this.rhythmStyle);
-        System.out.println("The isClassical : "+this.isClassical);
-        System.out.println("The isFolk : "+this.isFolk);
-        System.out.println("The isPopular : "+this.isPopular);
-        System.out.println("The stageType : "+this.stageType);
-        System.out.println("The trainingRequired : "+this.trainingRequired);
-        System.out.println("The popularityRank : "+this.popularityRank);
-        System.out.println("The festivalPerformed : "+this.festivalPerformed);
-        System.out.println("The mainInstrument : "+this.mainInstrument);
-        System.out.println("The choreographerName : "+this.choreographerName);
-		
-		form.getFormDetails();
+        System.out.println("danceId : "+this.danceId);
+        System.out.println("danceName : "+this.danceName);
+        System.out.println("country : "+this.country);
+        System.out.println("category : "+this.category);
+        System.out.println("totalForms : "+this.totalForms);
+        System.out.println("groupDance : "+this.groupDance);
+        System.out.println("soloDance : "+this.soloDance);
+        System.out.println("competitionType : "+this.competitionType);
+        System.out.println("danceStyle : "+this.danceStyle);
+        System.out.println("costumeColor : "+this.costumeColor);
+        System.out.println("popularityRank : "+this.popularityRank);
+        System.out.println("trainingInstitute : "+this.trainingInstitute);
+        System.out.println("practiceHours : "+this.practiceHours);
+        System.out.println("internationalPerformance : "+this.internationalPerformance);
+        System.out.println("danceFestival : "+this.danceFestival);
+        System.out.println("musicGenre : "+this.musicGenre);
+        System.out.println("dancersCount : "+this.dancersCount);
+        System.out.println("choreographyType : "+this.choreographyType);
+        System.out.println("danceLevel : "+this.danceLevel);
+        System.out.println("danceStatus : "+this.danceStatus);
+
+        form.getFormDetails();
     }
 }

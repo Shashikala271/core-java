@@ -1,54 +1,85 @@
 class Formula1 {
 
-    int carNumber;
-    String driverName;
-    String teamName;
+    int leagueId;
+    String leagueName;
+    String governingBody;
+    String headquarters;
     String country;
-    int championshipsWon;
-    int racesParticipated;
-    int racesWon;
-    int polePositions;
-    int fastestLaps;
-    int totalPoints;
-    double topSpeed;
-    String engineManufacturer;
-    String tyreSupplier;
-    String carModel;
-    int seasonYear;
-    String teamPrincipal;
-    boolean isChampion;
-    int podiumFinishes;
-    double lapRecordTime;
-    String homeGrandPrix;
-	Franchise franchise;
-	
-	public void getFormulaDetails(){
-		
-		System.out.println("----------------");
-		System.out.println("The Formula1 details: ");
-		System.out.println("The carNumber: "+this.carNumber);
-		System.out.println("The driverName : "+this.driverName);
-		System.out.println("The teamName: "+this.teamName);
-		System.out.println("The country : "+this.country);
-		System.out.println("The championshipsWon: "+this.championshipsWon);
-		System.out.println("The racesParticipated : "+this.racesParticipated);
-		System.out.println("The racesWon : "+this.racesWon);
-		System.out.println("The polePositions : "+this.polePositions);
-		System.out.println("The fastestLaps: "+this.fastestLaps);
-		System.out.println("The totalPoints : "+this.totalPoints);
-		System.out.println("The topSpeed : "+this.topSpeed);
-		System.out.println("The engineManufacturer : "+this.engineManufacturer);
-		System.out.println("The tyreSupplier : "+this.tyreSupplier);
-		System.out.println("The carModel: "+this.carModel);
-		System.out.println("The seasonYear : "+this.seasonYear);
-		System.out.println("The teamPrincipal: "+this.teamPrincipal);
-		System.out.println("isChampion : "+this.isChampion);
-		System.out.println("podiumFinishes : "+this.podiumFinishes);
-		System.out.println("lapRecordTime : "+this.lapRecordTime);
-		System.out.println("homeGrandPrix : "+this.homeGrandPrix);
-		
-		franchise.getFranchiseDetails();
-		
-	}
+    int establishedYear;
+    int totalTeams;
+    int totalDrivers;
+    int totalRaces;
+    String currentChampion;
+    boolean turboEngines;
+    boolean hybridTechnology;
+    boolean safetyCars;
+    boolean pitStops;
+    String officialWebsite;
+    String broadcastPartner;
+    int globalViewers;
+    int rating;
+    String raceCategory;
+    String leagueStatus;
 
+    Franchise franchise;
+
+    public Formula1(int leagueId,String leagueName,String governingBody,
+    String headquarters,String country,int establishedYear,
+    int totalTeams,int totalDrivers,int totalRaces,
+    String currentChampion,boolean turboEngines,
+    boolean hybridTechnology,boolean safetyCars,
+    boolean pitStops,String officialWebsite,
+    String broadcastPartner,int globalViewers,
+    int rating,String raceCategory,String leagueStatus,
+    Franchise franchise){
+
+        this.leagueId=leagueId;
+        this.leagueName=leagueName;
+        this.governingBody=governingBody;
+        this.headquarters=headquarters;
+        this.country=country;
+        this.establishedYear=establishedYear;
+        this.totalTeams=totalTeams;
+        this.totalDrivers=totalDrivers;
+        this.totalRaces=totalRaces;
+        this.currentChampion=currentChampion;
+        this.turboEngines=turboEngines;
+        this.hybridTechnology=hybridTechnology;
+        this.safetyCars=safetyCars;
+        this.pitStops=pitStops;
+        this.officialWebsite=officialWebsite;
+        this.broadcastPartner=broadcastPartner;
+        this.globalViewers=globalViewers;
+        this.rating=rating;
+        this.raceCategory=raceCategory;
+        this.leagueStatus=leagueStatus;
+        this.franchise=franchise;
+    }
+
+    public void getFormulaDetails(){
+
+        System.out.println("------ Formula1 Details ------");
+        System.out.println("leagueId : "+this.leagueId);
+        System.out.println("leagueName : "+this.leagueName);
+        System.out.println("governingBody : "+this.governingBody);
+        System.out.println("headquarters : "+this.headquarters);
+        System.out.println("country : "+this.country);
+        System.out.println("establishedYear : "+this.establishedYear);
+        System.out.println("totalTeams : "+this.totalTeams);
+        System.out.println("totalDrivers : "+this.totalDrivers);
+        System.out.println("totalRaces : "+this.totalRaces);
+        System.out.println("currentChampion : "+this.currentChampion);
+        System.out.println("turboEngines : "+this.turboEngines);
+        System.out.println("hybridTechnology : "+this.hybridTechnology);
+        System.out.println("safetyCars : "+this.safetyCars);
+        System.out.println("pitStops : "+this.pitStops);
+        System.out.println("officialWebsite : "+this.officialWebsite);
+        System.out.println("broadcastPartner : "+this.broadcastPartner);
+        System.out.println("globalViewers : "+this.globalViewers);
+        System.out.println("rating : "+this.rating);
+        System.out.println("raceCategory : "+this.raceCategory);
+        System.out.println("leagueStatus : "+this.leagueStatus);
+
+        franchise.getFranchiseDetails();
+    }
 }

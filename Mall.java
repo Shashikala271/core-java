@@ -5,48 +5,80 @@ class Mall {
     String location;
     String city;
     String state;
+    String country;
     int totalFloors;
     int totalShops;
     int parkingCapacity;
-    double totalArea;
+    int totalEmployees;
     String openingTime;
     String closingTime;
     boolean hasFoodCourt;
     boolean hasCinema;
     boolean hasGamingZone;
-    boolean hasParking;
+    boolean hasWifi;
     String ownerName;
     int establishedYear;
-    String securityAgency;
     String contactNumber;
-    double maintenanceCost;
+    double annualRevenue;
+
     Shop shop;
-	
-	public void getMallDetails(){
-	
-	System.out.println("-----------------------");
-	System.out.println("The Mall Details: ");
-	System.out.println("The Mall Id : "+this.mallId);
-	System.out.println("The Mall Name : "+this.mallName);
-	System.out.println("The Mall Location : "+this.location);
-	System.out.println("The mall city : "+this.city);
-	System.out.println("The mall state : "+this.state);
-	System.out.println("The mall totalFloors : "+this.totalFloors);
-	System.out.println("The mall totalShops :"+this.totalShops);
-	System.out.println("The parkingCapacity : "+this.parkingCapacity);
-	System.out.println("The totalArea : "+this.totalArea);
-	System.out.println("The openingTime :"+this.openingTime);
-	System.out.println("The closingTime : "+this.closingTime);
-	System.out.println("The mall hasFoodCourt : "+this.hasFoodCourt);
-	System.out.println("The mall hasCinema : "+this.hasCinema);
-	System.out.println("The mall hasGamingZone: "+this.hasGamingZone);
-	System.out.println("The mall hasParking : "+this.hasParking);
-	System.out.println("The mall ownerName : "+this.ownerName);
-	System.out.println("The mall establishedYear "+this.establishedYear);
-	System.out.println("The mall has securityAgency : "+this.securityAgency);
-	System.out.println("The mall contactNumber : "+this.contactNumber);
-	System.out.println("The mall maintenanceCost : "+this.maintenanceCost);
-	
-	shop.getShopDetails(); 
-	}
+
+    public Mall(int mallId,String mallName,String location,String city,
+    String state,String country,int totalFloors,int totalShops,
+    int parkingCapacity,int totalEmployees,String openingTime,
+    String closingTime,boolean hasFoodCourt,boolean hasCinema,
+    boolean hasGamingZone,boolean hasWifi,String ownerName,
+    int establishedYear,String contactNumber,double annualRevenue,
+    Shop shop){
+
+        this.mallId=mallId;
+        this.mallName=mallName;
+        this.location=location;
+        this.city=city;
+        this.state=state;
+        this.country=country;
+        this.totalFloors=totalFloors;
+        this.totalShops=totalShops;
+        this.parkingCapacity=parkingCapacity;
+        this.totalEmployees=totalEmployees;
+        this.openingTime=openingTime;
+        this.closingTime=closingTime;
+        this.hasFoodCourt=hasFoodCourt;
+        this.hasCinema=hasCinema;
+        this.hasGamingZone=hasGamingZone;
+        this.hasWifi=hasWifi;
+        this.ownerName=ownerName;
+        this.establishedYear=establishedYear;
+        this.contactNumber=contactNumber;
+        this.annualRevenue=annualRevenue;
+        this.shop=shop;
+    }
+
+    public void getMallDetails(){
+
+        System.out.println("-------");
+        System.out.println("Mall Details");
+        System.out.println("mallId : "+this.mallId);
+        System.out.println("mallName : "+this.mallName);
+        System.out.println("location : "+this.location);
+        System.out.println("city : "+this.city);
+        System.out.println("state : "+this.state);
+        System.out.println("country : "+this.country);
+        System.out.println("totalFloors : "+this.totalFloors);
+        System.out.println("totalShops : "+this.totalShops);
+        System.out.println("parkingCapacity : "+this.parkingCapacity);
+        System.out.println("totalEmployees : "+this.totalEmployees);
+        System.out.println("openingTime : "+this.openingTime);
+        System.out.println("closingTime : "+this.closingTime);
+        System.out.println("hasFoodCourt : "+this.hasFoodCourt);
+        System.out.println("hasCinema : "+this.hasCinema);
+        System.out.println("hasGamingZone : "+this.hasGamingZone);
+        System.out.println("hasWifi : "+this.hasWifi);
+        System.out.println("ownerName : "+this.ownerName);
+        System.out.println("establishedYear : "+this.establishedYear);
+        System.out.println("contactNumber : "+this.contactNumber);
+        System.out.println("annualRevenue : "+this.annualRevenue);
+
+        shop.getShopDetails();
+    }
 }
